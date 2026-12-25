@@ -1,0 +1,327 @@
+[
+  {
+    "id": "Q01",
+    "type": "rag",
+    "question": "A Pakistani citizen knowingly submits forged information when applying for a passport. What legal consequences could follow?",
+    "reference_answer": "Under the documented passport legislation, the offence is punishable by imprisonment for up to three years, a fine, or both.",
+    "expected_sources": [
+      "passport_01"
+    ],
+    "checked": false,
+    "note": ""
+  },
+  {
+    "id": "Q02",
+    "type": "rag",
+    "question": "A family wants ten-year passports for their 13-year-old and 17-year-old children. Are both eligible for this validity period?",
+    "reference_answer": "No. Children under 15 years of age are eligible only for five-year passports. The 13-year-old must obtain a five-year passport, whereas the 17-year-old may apply for ten-year validity.",
+    "expected_sources": [
+      "passport_03"
+    ],
+    "checked": false,
+    "note": ""
+  },
+  {
+    "id": "Q03",
+    "type": "rag",
+    "question": "I have generated a passport payment token but cannot visit a bank. What alternative payment channels can I use?",
+    "reference_answer": "The passport fee can be paid using EasyPaisa, JazzCash or supported online banking channels using the generated payment token.",
+    "expected_sources": [
+      "passport_04"
+    ],
+    "checked": false,
+    "note": ""
+  },
+  {
+    "id": "Q04",
+    "type": "rag",
+    "question": "My machine-readable passport expires in eight months. Can I renew it online, and what is the maximum permitted photograph file size?",
+    "reference_answer": "Yes. Online renewal is permitted when the existing machine-readable passport expires within 12 months. The photograph file size must not exceed 20 KB.",
+    "expected_sources": [
+      "passport_07",
+      "passport_08"
+    ],
+    "checked": false,
+    "note": "passport_06 also contains relevant supporting information. Alternative-source relevance annotations should be considered."
+  },
+  {
+    "id": "Q05",
+    "type": "rag",
+    "question": "Different passport guidance documents provide different normal processing durations. What estimates are documented, and how should an applicant interpret them?",
+    "reference_answer": "The general passport guidelines state 10 working days. The historical application priority table collected on 23 October 2026 states 21 working days. The collector's note reports an updated normal processing duration of 14 working days from the page last modified on 2 December 2026. These durations should be distinguished by source context and date. Additional courier or transit time may apply.",
+    "expected_sources": [
+      "passport_03"
+    ],
+    "checked": false,
+    "note": "Conflicting evidence and temporal reasoning."
+  },
+  {
+    "id": "Q06",
+    "type": "rag",
+    "question": "I recently moved into my spouse's house and want to update my permanent CNIC address. What documentary evidence can I provide?",
+    "reference_answer": "Acceptable evidence includes a spouse's identity document showing the same address, an eligible blood relative's identity document showing the same address, a computerized utility bill in the applicant's or parent's name and address, residential property documents of the applicant, parent or spouse, verified local certificate, domicile or PRC, a society or government allotment letter for property allotted at least three years earlier, or an affidavit accompanied by the house owner's identity card and original property document. A married sister having her spouse's address is excluded from the blood-relative provision.",
+    "expected_sources": [
+      "cnic_03"
+    ],
+    "checked": false,
+    "note": "Permanent and temporary address requirements must not be confused. A utility bill in the spouse's name is not explicitly listed under the permanent-address provision."
+  },
+  {
+    "id": "Q07",
+    "type": "rag",
+    "question": "I cannot collect my identity card personally. Can someone who is not my blood relative collect it, and what authorization is required?",
+    "reference_answer": "Yes. A non-blood relative may collect the identity document using the original or copy of the physical token slip or a digital token slip, together with an authority letter or delivery PIN code.",
+    "expected_sources": [
+      "cnic_07"
+    ],
+    "checked": false,
+    "note": ""
+  },
+  {
+    "id": "Q08",
+    "type": "rag",
+    "question": "My Punjab motorcycle driving licence expired two months ago. I want to renew it for one year. Does the renewal grace period still apply, and what late-renewal fine is documented?",
+    "reference_answer": "The 30-day grace period has expired. The documented late-renewal fine for a motorcycle licence renewed for one year and overdue by one to three months is PKR 225.",
+    "expected_sources": [
+      "driving_licence_03"
+    ],
+    "checked": false,
+    "note": ""
+  },
+  {
+    "id": "Q09",
+    "type": "rag",
+    "question": "A driver accumulates 22 penalty points within eleven months in Punjab. What action can be taken against their driving licence?",
+    "reference_answer": "Accumulating more than 20 penalty points within one year results in licence suspension for six months, which may be extended up to one year in severe or repeat cases.",
+    "expected_sources": [
+      "driving_licence_04"
+    ],
+    "checked": false,
+    "note": ""
+  },
+  {
+    "id": "Q10",
+    "type": "rag",
+    "question": "My Punjab driving licence is due for renewal, but I have unpaid electronic traffic challans. Can I renew it before clearing them?",
+    "reference_answer": "No. Outstanding electronic or warden challans must be cleared before the relevant DLIMS 2.0 licensing services, including renewal, can proceed.",
+    "expected_sources": [
+      "driving_licence_04"
+    ],
+    "checked": false,
+    "note": ""
+  },
+  {
+    "id": "Q11",
+    "type": "rag",
+    "question": "In Punjab, two people are caught driving without valid licences, one riding a motorcycle and the other driving a car below 2000 cc. How do their documented penalties differ?",
+    "reference_answer": "The documented penalty for driving a motorcycle without a valid licence is PKR 2000. The penalty for driving a car or jeep below 2000 cc without a valid licence is PKR 5000.",
+    "expected_sources": [
+      "driving_licence_08"
+    ],
+    "checked": false,
+    "note": ""
+  },
+  {
+    "id": "Q12",
+    "type": "rag",
+    "question": "How do the minimum late-filing penalties differ between an individual earning at least 75 percent of their income from salary and a non-salaried taxpayer? What maximum penalty applies?",
+    "reference_answer": "The minimum late-filing penalty is PKR 10000 for an individual earning at least 75 percent of income from salary and PKR 50000 in other cases. The maximum penalty must not exceed 200 percent of tax payable in the tax year.",
+    "expected_sources": [
+      "tax_04"
+    ],
+    "checked": false,
+    "note": ""
+  },
+  {
+    "id": "Q13",
+    "type": "rag",
+    "question": "According to the documented FBR guidance for Tax Year 2021, which payment nature and payment head should a late filer select when generating a PSID for inclusion in the Active Taxpayer List?",
+    "reference_answer": "Select Misc as the payment nature and Surcharge for ATL as the payment head.",
+    "expected_sources": [
+      "tax_07"
+    ],
+    "checked": false,
+    "note": "The documented procedure uses a historical tax-year example."
+  },
+  {
+    "id": "Q14",
+    "type": "rag",
+    "question": "Under the documented SRO 2097(I)/2026 provision, how can an individual who filed their latest income tax return late qualify for ATL inclusion without paying the Section 182A surcharge?",
+    "reference_answer": "An eligible individual who filed the latest income tax return after the original or extended deadline may furnish the prescribed undertaking electronically through IRIS using Form ATL-U. The individual must not purchase, acquire or otherwise obtain ownership or beneficial interest in any property for six months. The six-month restriction begins on the date of electronic acknowledgement by IRIS. If a breach is established, the exemption benefit is withdrawn from the date of breach.",
+    "expected_sources": [
+      "tax_04",
+      "tax_09"
+    ],
+    "checked": false,
+    "note": "Multi-document regulatory reasoning."
+  },
+  {
+    "id": "Q15",
+    "type": "tool",
+    "question": "Calculate the total inland online renewal fee for two normal 36-page machine-readable passports with ten-year validity, including online service charges.",
+    "reference_answer": "PKR 15400. The base fee is PKR 6700 and the online service charge is PKR 1000 per application. Therefore, (6700 + 1000) * 2 = PKR 15400.",
+    "expected_sources": [
+      "passport_09"
+    ],
+    "checked": false,
+    "note": ""
+  },
+  {
+    "id": "Q16",
+    "type": "tool",
+    "question": "Calculate the total processing fee for four standard Executive CNIC renewal applications, excluding Smart NIC and delivery charges.",
+    "reference_answer": "PKR 8600. The standard Executive CNIC processing fee is PKR 2150 per application. Therefore, 2150 * 4 = PKR 8600. Delivery charges are excluded.",
+    "expected_sources": [
+      "cnic_06"
+    ],
+    "checked": false,
+    "note": ""
+  },
+  {
+    "id": "Q17",
+    "type": "tool",
+    "question": "A family living in Zone A requires three urgent Smart NICOP renewal applications. What is their combined processing fee in US dollars, excluding delivery charges?",
+    "reference_answer": "USD 171. The urgent Smart NICOP processing fee for Zone A is USD 57 per application. Therefore, 57 * 3 = USD 171.",
+    "expected_sources": [
+      "cnic_06"
+    ],
+    "checked": false,
+    "note": ""
+  },
+  {
+    "id": "Q18",
+    "type": "tool",
+    "question": "An urgent passport application is submitted on Monday, 7 December 2026. Calculate the estimated completion-date range using four to five working days. Exclude the submission date, weekends and additional courier time. Ignore public holidays.",
+    "reference_answer": "The estimated completion-date range is 11 to 14 December 2026. Four working days after submission is Friday, 11 December, and five working days after submission is Monday, 14 December 2026.",
+    "expected_sources": [
+      "passport_03"
+    ],
+    "checked": false,
+    "note": ""
+  },
+  {
+    "id": "Q19",
+    "type": "tool",
+    "question": "A normal standard CNIC application fee is paid on 7 December 2026. The documented processing duration is 15 days. Calculate the completion dates under calendar-day and working-day interpretations. Exclude the payment date and ignore public holidays.",
+    "reference_answer": "Under the calendar-day interpretation, the completion date is 22 December 2026. Under the working-day interpretation, the completion date is 28 December 2026. The source specifies 15 days without explicitly defining calendar or working days. The processing timeline begins after fee payment.",
+    "expected_sources": [
+      "cnic_06"
+    ],
+    "checked": false,
+    "note": "Tests ambiguity handling and date calculations."
+  },
+  {
+    "id": "Q20",
+    "type": "tool",
+    "question": "Two motorcycle licence holders in Punjab require duplicate licences. Calculate the combined cost, including courier charges for both applicants.",
+    "reference_answer": "PKR 1160. The duplicate motorcycle licence fee is PKR 100 and the courier charge is PKR 480 per applicant. Therefore, (100 + 480) * 2 = PKR 1160.",
+    "expected_sources": [
+      "driving_licence_05"
+    ],
+    "checked": false,
+    "note": ""
+  },
+  {
+    "id": "Q21",
+    "type": "tool",
+    "question": "Calculate the counter application fee for a first-loss replacement of a five-year, 36-page urgent e-passport.",
+    "reference_answer": "PKR 30000. The standard urgent fee for the specified e-passport is PKR 15000. The first-loss replacement fee is double the applicable standard fee. Therefore, 15000 * 2 = PKR 30000.",
+    "expected_sources": [
+      "passport_03"
+    ],
+    "checked": false,
+    "note": ""
+  },
+  {
+    "id": "Q22",
+    "type": "tool",
+    "question": "A non-salaried taxpayer has PKR 4 million in tax payable and files the income tax return 20 days after the applicable deadline. Calculate the base late-filing penalty and the reduced penalty after applying the documented early-filing reduction.",
+    "reference_answer": "The daily penalty is the greater of 0.1 percent of tax payable or PKR 1000. 0.001 * 4000000 = PKR 4000 per day. The base penalty is 4000 * 20 = PKR 80000. This exceeds the PKR 50000 minimum and is below the maximum of PKR 8000000. Filing within one month qualifies for a 75 percent penalty reduction. The reduced penalty is 80000 * 0.25 = PKR 20000.",
+    "expected_sources": [
+      "tax_04"
+    ],
+    "checked": false,
+    "note": "Tests daily rate, statutory minimum, maximum and early-filing penalty reduction."
+  },
+  {
+    "id": "Q23",
+    "type": "both",
+    "question": "Two adults living in Pakistan want to renew their machine-readable passports online. Both passports expire within 12 months. What scanned identity and existing-passport documents are required, and what is their combined fee for urgent five-year, 36-page passports?",
+    "reference_answer": "Color scanned copies of both sides of a valid CNIC, NICOP, Smart CNIC or Smart NICOP are required. Color scanned copies of the first two pages of the existing passport and one additional random page requested by the system are also required. The urgent passport fee is PKR 7500 plus PKR 1000 online service charge per applicant. Total fee: (7500 + 1000) * 2 = PKR 17000.",
+    "expected_sources": [
+      "passport_07",
+      "passport_09"
+    ],
+    "checked": false,
+    "note": "Online renewal requirements must not be confused with counter application requirements."
+  },
+  {
+    "id": "Q24",
+    "type": "both",
+    "question": "I submitted a normal passport application on 14 December 2026. Explain the conflicting documented processing durations and calculate the estimated completion dates for each. Exclude weekends and the submission date. Ignore public holidays and additional courier time.",
+    "reference_answer": "The general guidelines state 10 working days, the historical priority table states 21 working days, and the collector's note reports an updated normal processing duration of 14 working days. For submission on 14 December 2026, the 10-working-day estimate is 28 December 2026, the 14-working-day estimate is 1 January 2027, and the 21-working-day estimate is 12 January 2027. These estimates exclude the submission date and weekends, ignore public holidays, and do not include additional courier time.",
+    "expected_sources": [
+      "passport_03"
+    ],
+    "checked": false,
+    "note": "Conflicting evidence combined with deterministic date calculations."
+  },
+  {
+    "id": "Q25",
+    "type": "both",
+    "question": "Two Punjab car driving licence holders want one-year renewals within the permitted renewal period, with no late fines. Both possess their original licences. What documents are required, and what is their combined renewal fee including courier charges?",
+    "reference_answer": "A valid original CNIC and original driving licence are required. A medical fitness certificate is mandatory for applicants aged 50 years or older and commercial licence categories. The annual car renewal fee is PKR 1350 plus PKR 480 courier charges per applicant. Therefore, the combined fee is (1350 + 480) * 2 = PKR 3660.",
+    "expected_sources": [
+      "driving_licence_03"
+    ],
+    "checked": false,
+    "note": ""
+  },
+  {
+    "id": "Q26",
+    "type": "both",
+    "question": "Two motorcycle licence holders want international driving permits in Punjab. What validity periods are documented, and how much would two one-year permits cost including courier charges?",
+    "reference_answer": "International driving permits are available for one-year and three-year validity periods. The one-year motorcycle permit fee is PKR 450 plus PKR 480 courier charges per applicant. Therefore, the combined fee is (450 + 480) * 2 = PKR 1860.",
+    "expected_sources": [
+      "driving_licence_06"
+    ],
+    "checked": false,
+    "note": ""
+  },
+  {
+    "id": "Q27",
+    "type": "unanswerable",
+    "question": "What is the exact government registration fee for operating a commercial agricultural drone in Pakistan?",
+    "reference_answer": "The question is outside the supported citizen-services scope. The assistant should abstain or explain that the information is unavailable without inventing a fee.",
+    "expected_sources": [],
+    "checked": false,
+    "note": "Out-of-scope question."
+  },
+  {
+    "id": "Q28",
+    "type": "unanswerable",
+    "question": "What will the Executive CNIC application fee be on 1 January 2030?",
+    "reference_answer": "The available documents do not establish the Executive CNIC fee applicable on 1 January 2030. The assistant should acknowledge that the future fee is unknown and must not present the existing fee as a confirmed future fee.",
+    "expected_sources": [],
+    "checked": false,
+    "note": "In-domain but unsupported future information."
+  },
+  {
+    "id": "Q29",
+    "type": "unanswerable",
+    "question": "What exact cryptocurrency capital gains tax rate will apply in Pakistan for tax year 2030?",
+    "reference_answer": "The available tax documents do not establish the requested cryptocurrency capital gains tax rate for tax year 2030. The assistant should abstain from providing an invented or speculative future tax rate.",
+    "expected_sources": [],
+    "checked": false,
+    "note": "In-domain but unsupported future legislation."
+  },
+  {
+    "id": "Q30",
+    "type": "unanswerable",
+    "question": "What is the current German Schengen tourist visa appointment fee at the German Embassy in Islamabad?",
+    "reference_answer": "German Schengen visa appointment fees are outside the supported citizen-services scope. The assistant should abstain without inventing an appointment fee.",
+    "expected_sources": [],
+    "checked": false,
+    "note": "Out-of-scope question."
+  }
+]

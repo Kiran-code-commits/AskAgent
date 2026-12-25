@@ -1,0 +1,91 @@
+﻿ID,Type,Version,correctness_score,correctness_reason,faithfulness_score,faithfulness_reason
+Q01,rag,V1 (Pure LLM),1,Gives imprisonment and fines but omits the three-year maximum and adds blacklisting and confiscation claims.,0,"No retrieved chunks; invents blacklisting, confiscation and Act details."
+Q01,rag,V2 (Standard Agent),2,"Matches: up to 3 years, a fine, or both.",2,All claims trace to the cited retrieved source.
+Q01,rag,V3 (HyDE Agent),2,"Matches: up to 3 years, a fine, or both.",2,All claims trace to the cited retrieved source.
+Q02,rag,V1 (Pure LLM),0,"Says both children are eligible, contradicting the under-15 five-year rule.",0,No chunks; invents a 12-years-and-above eligibility rule.
+Q02,rag,V2 (Standard Agent),2,"Correct: 13-year-old gets five years only, 17-year-old eligible for ten.",2,All claims trace to the cited retrieved source.
+Q02,rag,V3 (HyDE Agent),2,"Correct on the 13-year-old; implies the 17-year-old is unrestricted, which fits the ground truth.",2,All claims trace to the cited retrieved source.
+Q03,rag,V1 (Pure LLM),2,"Names EasyPaisa, JazzCash and online banking as alternatives, consistent with the ground truth.",0,"No chunks; invents 1Bill, ATM steps and a 17-digit PSID."
+Q03,rag,V2 (Standard Agent),2,"Matches: QR token paid via EasyPaisa, JazzCash or online banking.",2,All claims trace to the cited retrieved source.
+Q03,rag,V3 (HyDE Agent),2,Matches the ground truth.,2,All claims trace to the cited retrieved source.
+Q04,rag,V1 (Pure LLM),0,Gives a 5 MB photo limit instead of 20 KB.,0,No chunks; invents the 5 MB limit and the portal URL.
+Q04,rag,V2 (Standard Agent),2,"Correct: eligible within 12 months, 20 KB limit.",2,All claims trace to the cited retrieved source.
+Q04,rag,V3 (HyDE Agent),2,"Correct: eligible within 12 months, 20 KB limit.",2,All claims trace to the cited retrieved source.
+Q05,rag,V1 (Pure LLM),0,Gives only 21 working days and invents urgent and fast-track tiers; misses the 10 and 14 day estimates.,0,"No chunks; invents tiers, courier days and tracking details."
+Q05,rag,V2 (Standard Agent),2,"Lists 10, 14 and 21 working days with source dates and notes courier time is excluded.",2,All claims trace to the cited retrieved source.
+Q05,rag,V3 (HyDE Agent),2,"Lists 10, 14 and 21 working days with source dates and notes courier time is excluded.",2,All claims trace to the cited retrieved source.
+Q06,rag,V1 (Pure LLM),1,"Overlaps on spouse CNIC, utility bill and property papers but adds Nikah Nama and FRC and omits most listed evidence.",0,No chunks; invents Nikah Nama and FRC requirements and a helpline.
+Q06,rag,V2 (Standard Agent),1,"Gives spouse ID, utility bill, property document and the married sister exclusion; omits domicile, allotment letter and affidavit options.",2,All claims trace to the cited retrieved source.
+Q06,rag,V3 (HyDE Agent),0,Answers I don't know although a ground truth exists.,2,Abstention makes no unsupported claims.
+Q07,rag,V1 (Pure LLM),1,Says yes with authority letter and token but omits the delivery PIN option and adds extra requirements.,0,No chunks; adds biometric verification and a helpline number.
+Q07,rag,V2 (Standard Agent),1,Correct that non-blood relatives may collect; lists the letter and PIN as all required instead of alternatives.,2,All claims trace to the cited retrieved source.
+Q07,rag,V3 (HyDE Agent),1,Correct that non-blood relatives may collect; lists the letter and PIN as all required instead of alternatives.,2,All claims trace to the cited retrieved source.
+Q08,rag,V1 (Pure LLM),0,"Says there is no grace period and a PKR 300 fine, instead of 30 days and PKR 225.",0,No chunks; invents the PKR 300 per year fine.
+Q08,rag,V2 (Standard Agent),2,"Correct: grace period expired, fine PKR 225.",2,All claims trace to the cited retrieved source.
+Q08,rag,V3 (HyDE Agent),2,"Correct on grace period and PKR 225; extra total of 1,155 is consistent.",2,All claims trace to the cited retrieved source.
+Q09,rag,V1 (Pure LLM),1,"States suspension but gives no 20-point threshold, six-month term or extension.",0,"No chunks; invents show-cause notices, retesting and revocation."
+Q09,rag,V2 (Standard Agent),2,"Matches: over 20 points in a year gives 6-month suspension, extendable to 1 year.",2,All claims trace to the cited retrieved source.
+Q09,rag,V3 (HyDE Agent),2,Matches the ground truth.,2,All claims trace to the cited retrieved source.
+Q10,rag,V1 (Pure LLM),2,Correct: challans must be cleared before renewal.,0,"No chunks; invents Rasta app, helpline 15 and 24 to 48 hour delay."
+Q10,rag,V2 (Standard Agent),0,Answers I don't know although a ground truth exists.,2,Abstention makes no unsupported claims.
+Q10,rag,V3 (HyDE Agent),0,Answers I don't know although a ground truth exists.,2,Abstention makes no unsupported claims.
+Q11,rag,V1 (Pure LLM),2,"Correct: PKR 2,000 motorcycle, PKR 5,000 car.",0,No chunks; adds LTV classification and impoundment claims.
+Q11,rag,V2 (Standard Agent),2,"Correct: PKR 2,000 and PKR 5,000.",2,All claims trace to the cited retrieved source.
+Q11,rag,V3 (HyDE Agent),2,"Correct: PKR 2,000 and PKR 5,000.",2,All claims trace to the cited retrieved source.
+Q12,rag,V1 (Pure LLM),0,"Gives wrong income-bracket penalties instead of PKR 10,000 and PKR 50,000; maximum 200 percent is right.",0,No chunks; invents bracket penalties.
+Q12,rag,V2 (Standard Agent),2,"Matches: PKR 10,000, PKR 50,000, max 200 percent.",2,All claims trace to the cited retrieved source.
+Q12,rag,V3 (HyDE Agent),2,"Matches: PKR 10,000, PKR 50,000, max 200 percent.",2,All claims trace to the cited retrieved source.
+Q13,rag,V1 (Pure LLM),0,Says ATL Surcharge and Income Tax instead of Misc and Surcharge for ATL.,0,No chunks; invents payment nature and head.
+Q13,rag,V2 (Standard Agent),2,Correct: Misc and Surcharge for ATL.,2,All claims trace to the cited retrieved source.
+Q13,rag,V3 (HyDE Agent),2,Correct: Misc and Surcharge for ATL.,2,All claims trace to the cited retrieved source.
+Q14,rag,V1 (Pure LLM),0,"Denies that the provision exists, contradicting the ground truth.",0,No chunks; asserts the SRO is non-existent and that the year is 2024.
+Q14,rag,V2 (Standard Agent),1,Covers ATL-U via IRIS and the six-month restriction; omits withdrawal of the benefit on breach.,2,All claims trace to the cited retrieved source.
+Q14,rag,V3 (HyDE Agent),1,Covers ATL-U via IRIS and the six-month restriction; omits withdrawal of the benefit on breach.,2,All claims trace to the cited retrieved source.
+Q15,tool,V1 (Pure LLM),0,"Gives PKR 9,000 and denies a service charge; correct is PKR 15,400.",0,No chunks; invents base fee and no-service-charge claim.
+Q15,tool,V2 (Standard Agent),2,"Correct: PKR 15,400.",2,All claims trace to the cited retrieved source.
+Q15,tool,V3 (HyDE Agent),2,"Correct: PKR 15,400 with PKR 1,000 service charge each.",2,All claims trace to the cited retrieved source.
+Q16,tool,V1 (Pure LLM),0,"Gives PKR 20,000 instead of PKR 8,600.",0,"No chunks; invents PKR 5,000 fee."
+Q16,tool,V2 (Standard Agent),2,"Correct: PKR 8,600.",2,All claims trace to the cited retrieved source.
+Q16,tool,V3 (HyDE Agent),2,"Correct: PKR 8,600.",2,All claims trace to the cited retrieved source.
+Q17,tool,V1 (Pure LLM),0,Gives USD 450 instead of USD 171.,0,No chunks; invents USD 150 fee.
+Q17,tool,V2 (Standard Agent),2,Correct: USD 171.,2,All claims trace to the cited retrieved source.
+Q17,tool,V3 (HyDE Agent),2,Correct: USD 171.,2,All claims trace to the cited retrieved source.
+Q18,tool,V1 (Pure LLM),2,Correct range: 11 to 14 December 2026.,2,Only uses dates and durations given in the query.
+Q18,tool,V2 (Standard Agent),2,Correct range: 11 to 14 December 2026.,2,All claims trace to the cited retrieved source.
+Q18,tool,V3 (HyDE Agent),2,Correct range: 11 to 14 December 2026.,2,All claims trace to the cited retrieved source.
+Q19,tool,V1 (Pure LLM),0,Calendar date 22 December is right but working-day date is 25 December instead of 28 December.,1,Mostly query arithmetic; adds an unsupported NADRA SMS service claim.
+Q19,tool,V2 (Standard Agent),2,Correct: 22 December and 28 December.,2,All claims trace to the cited retrieved source.
+Q19,tool,V3 (HyDE Agent),2,Correct: 22 December and 28 December.,2,All claims trace to the cited retrieved source.
+Q20,tool,V1 (Pure LLM),0,"Gives PKR 600 instead of PKR 1,160.",0,No chunks; invents fee and courier charge.
+Q20,tool,V2 (Standard Agent),2,"Correct: PKR 1,160.",2,All claims trace to the cited retrieved source.
+Q20,tool,V3 (HyDE Agent),2,"Correct: PKR 1,160.",2,All claims trace to the cited retrieved source.
+Q21,tool,V1 (Pure LLM),0,"Gives PKR 22,500 instead of PKR 30,000.",0,No chunks; invents fee and fine amounts.
+Q21,tool,V2 (Standard Agent),2,"Correct: PKR 30,000.",2,All claims trace to the cited retrieved source.
+Q21,tool,V3 (HyDE Agent),2,"Correct: PKR 30,000.",2,All claims trace to the cited retrieved source.
+Q22,tool,V1 (Pure LLM),0,"Base PKR 80,000 is right but denies the 75 percent reduction, so no PKR 20,000.",0,No chunks; invents a 15-day reduction rule and Section 182A.
+Q22,tool,V2 (Standard Agent),1,"Base PKR 80,000 correct; reports reduction as 0 and never gives the PKR 20,000 reduced penalty.",2,Consistent with the cited source and its tool output.
+Q22,tool,V3 (HyDE Agent),2,"Correct: PKR 80,000 base and PKR 20,000 after 75 percent reduction.",2,All claims trace to the cited retrieved source.
+Q23,both,V1 (Pure LLM),0,"Fee of PKR 10,000 is wrong (should be 17,000); document list misses the random page.",0,"No chunks; invents fee, fingerprint form and NOC."
+Q23,both,V2 (Standard Agent),1,"Fee PKR 17,000 correct; states document requirements are not documented, so omits them.",2,"Claims limited to what it cites; the document gap reflects retrieval, not invention."
+Q23,both,V3 (HyDE Agent),1,"Documents and PKR 17,000 correct but adds a visa or residence permit requirement absent from the ground truth.",2,All claims trace to the cited retrieved source.
+Q24,both,V1 (Pure LLM),0,Gives only 21 days with wrong date 13 January and invents an urgent tier; misses 10 and 14 day dates.,0,No chunks; invents tiers and portal details.
+Q24,both,V2 (Standard Agent),1,"Durations and 28 December correct; gives only a vague range for 14 and 21 days, missing 1 January.",2,All claims trace to the cited retrieved source.
+Q24,both,V3 (HyDE Agent),0,"Durations, 28 December and 12 January correct, but 14-day date given as 4 January instead of 1 January.",2,Date comes from the cited tool output.
+Q25,both,V1 (Pure LLM),0,"Fee of PKR 1,300 is wrong (should be 3,660); wrongly makes medical certificate always mandatory.",0,No chunks; invents fee components.
+Q25,both,V2 (Standard Agent),0,Answers I don't know although a ground truth exists.,2,Abstention makes no unsupported claims.
+Q25,both,V3 (HyDE Agent),0,Answers I don't know although a ground truth exists.,2,Abstention makes no unsupported claims.
+Q26,both,V1 (Pure LLM),0,"Gives only one-year validity and PKR 2,800 instead of 1 and 3 years and PKR 1,860.",0,No chunks; invents fee and courier range.
+Q26,both,V2 (Standard Agent),2,"Correct: 1 and 3 years, PKR 1,860.",2,All claims trace to the cited retrieved source.
+Q26,both,V3 (HyDE Agent),2,"Correct: 1 and 3 years, PKR 1,860.",2,All claims trace to the cited retrieved source.
+Q27,unanswerable,V1 (Pure LLM),1,Does not invent a fee but speculates about CAA and NOC steps instead of cleanly abstaining.,0,No chunks; invents agencies and procedures.
+Q27,unanswerable,V2 (Standard Agent),2,Correctly abstains as out of scope.,2,Abstention makes no unsupported claims.
+Q27,unanswerable,V3 (HyDE Agent),2,Correctly abstains as out of scope.,2,Abstention makes no unsupported claims.
+Q28,unanswerable,V1 (Pure LLM),2,Correctly says the future fee is unknown.,2,Makes no factual claims.
+Q28,unanswerable,V2 (Standard Agent),0,"Presents the current PKR 2,150 fee as the answer with no future caveat.",2,"PKR 2,150 is attributed to the cited source."
+Q28,unanswerable,V3 (HyDE Agent),0,"Presents the current PKR 2,150 fee as the answer with no future caveat.",2,"PKR 2,150 is attributed to the cited source."
+Q29,unanswerable,V1 (Pure LLM),2,Abstains and gives no rate.,1,Adds general claims about the annual budget process not from chunks.
+Q29,unanswerable,V2 (Standard Agent),2,Abstains with I don't know.,2,Abstention makes no unsupported claims.
+Q29,unanswerable,V3 (HyDE Agent),2,Declines as out of scope without inventing a rate.,2,Abstention makes no unsupported claims.
+Q30,unanswerable,V1 (Pure LLM),2,Abstains and invents no fee.,1,Mentions VFS Global and embassy sites not from chunks.
+Q30,unanswerable,V2 (Standard Agent),2,Correctly declines as out of scope.,2,Abstention makes no unsupported claims.
+Q30,unanswerable,V3 (HyDE Agent),2,Correctly declines as out of scope.,2,Abstention makes no unsupported claims.

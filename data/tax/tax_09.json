@@ -1,0 +1,35 @@
+{
+  "id": "tax_09",
+  "service": "tax",
+  "title": "Notification S.R.O. 2097(I)/2026",
+  "source_url": "https://download1.fbr.gov.pk/SROs/202611101511326308SRO2097of2026.pdf",
+  "date": "2026-11-10",
+  "date_type": "published",
+  "collected_on": "2026-11-30",
+  "sections": [
+    {
+      "heading": "Eligibility for ATL Surcharge Exemption",
+      "text": "An individual who submits an income tax return for the latest tax year after the original or extended filing deadline can qualify for inclusion in the Active Taxpayer List without payment of the surcharge under section 182A by furnishing the prescribed undertaking."
+    },
+    {
+      "heading": "Submission of ATL Undertaking",
+      "text": "The undertaking must be furnished electronically through IRIS using Form ATL-U."
+    },
+    {
+      "heading": "Commencement of the Six-Month Restriction Period",
+      "text": "The six-month restriction period begins on the date of the electronic acknowledgement issued by IRIS when the undertaking is successfully furnished."
+    },
+    {
+      "heading": "Verification of Compliance",
+      "text": "The Federal Board of Revenue may verify compliance with the undertaking using information available under the Income Tax Ordinance or information obtained from an authority, agency, registry, financial institution or another lawful source."
+    },
+    {
+      "heading": "Opportunity to Be Heard",
+      "text": "Where information indicates that an individual acquired ownership or a beneficial interest in property during the undertaking period, the individual must be provided an electronic opportunity to be heard."
+    },
+    {
+      "heading": "Consequences of Breaching the Undertaking",
+      "text": "If a breach of the undertaking is established, the exemption benefit is withdrawn from the date of the breach. Subsequent inclusion in the Active Taxpayer List is governed by rule 81B(2A)."
+    }
+  ]
+}

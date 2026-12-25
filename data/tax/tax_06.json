@@ -1,0 +1,55 @@
+{
+  "id": "tax_06",
+  "service": "tax",
+  "title": "Normal Income Tax Return User Manual Version 1.1",
+  "source_url": "https://e.fbr.gov.pk/SOP/IRIS/Iris_UGD_ITR_Urdu.pdf",
+  "date": "2026-11-30",
+  "date_type": "collection_date",
+  "collected_on": "2026-11-30",
+  "sections": [
+    {
+      "heading": "Categories of Income",
+      "text": "The income tax return supports the declaration of employment income, property income, business income, capital gains, income from other sources, foreign income and agricultural income."
+    },
+    {
+      "heading": "Salary and Employment Income",
+      "text": "Taxpayers can report income received from multiple employers. Employer registration information and employer names are required to maintain salary records. Salary-related tax deductions are recorded separately for tax computation."
+    },
+    {
+      "heading": "Wealth Statement Requirements for Non-Residents",
+      "text": "Submission of a wealth statement is mandatory for a non-resident person who is a member of an Association of Persons in Pakistan.\nNon-resident taxpayers who are not submitting a wealth statement can record immovable properties relevant to property income, agricultural income and capital gains on immovable property."
+    },
+    {
+      "heading": "Property Income",
+      "text": "Property income includes income earned from renting or leasing residential, commercial or other immovable properties. Property ownership and other required property details must be declared. Allowable deductions relating to property income can also be recorded."
+    },
+    {
+      "heading": "Previously Declared Properties",
+      "text": "Previously declared properties cannot be removed directly from the return. Their status can be updated to reflect disposal, including sale or gifting."
+    },
+    {
+      "heading": "Business Income",
+      "text": "Business income declarations include revenue, expenses, deductions, adjustments, tax details, manufacturing and trading information, and balance sheet information.\nAdministrative, management, selling, financial and other allowable business expenses can be recorded."
+    },
+    {
+      "heading": "Admissible and Inadmissible Business Deductions",
+      "text": "Admissible deductions are allowable expenses that reduce taxable business income. Inadmissible deductions are expenses that are not allowable for tax computation purposes."
+    },
+    {
+      "heading": "Capital Gains",
+      "text": "Capital gains include gains from securities, shares, immovable property, mutual funds and other capital assets."
+    },
+    {
+      "heading": "Income from Other Sources",
+      "text": "Other sources include dividends, profit on debt, royalties, prizes, winnings, annuities and other taxable income not classified under another head."
+    },
+    {
+      "heading": "Foreign Income",
+      "text": "Foreign salary, property income, business income, capital gains and other foreign income are reported through dedicated sections of the income tax return."
+    },
+    {
+      "heading": "Agricultural Income",
+      "text": "Agricultural income includes earnings from cultivation, agricultural produce, orchards, crops and other farming-related activities."
+    }
+  ]
+}

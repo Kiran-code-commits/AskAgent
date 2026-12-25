@@ -1,0 +1,15 @@
+{
+  "id": "tax_05",
+  "service": "tax",
+  "title": "How to create an ADC payment for Income Tax, Sales Tax or FED and pay it online through any bank",
+  "source_url": "https://download1.fbr.gov.pk/Docs/20211191412128257e-PaymentIncomeTax%2CSalesTax%26FED.pdf",
+  "date": "2026-11-30",
+  "date_type": "collection_date",
+  "collected_on": "2026-11-30",
+  "sections": [
+    {
+      "heading": "How to create an ADC payment for Income Tax, Sales Tax or FED and pay it online through any bank",
+      "text": "For income tax e-payment, select the Tax Year and identify the taxpayer using NTN/FTN, CNIC or registration number. The taxpayer's name is automatically populated after entering the identification number and pressing Tab. Select the Tax Payment Nature and complete the payment details. The available payment natures shown include admitted income tax, advance income tax, CVT, demanded income tax, miscellaneous, adjustable withheld income tax, final or fixed or minimum or average or relevant or reduced withheld income tax, WPPF and WWF.\nSelect ADC (e-Payment) in the particulars of payment. Provide a correct, active email address and mobile number. Create the payment and resolve any errors displayed before confirming it. Confirmation generates a Payment Slip ID (PSID). Print the PSID slip and retain its number for payment through online banking, mobile banking, over-the-counter payment or an ATM.\nADC/OTC payment is compulsory for corporate taxpayers according to the form notice. Taxpayers can pay tax at banks and their branches by cash, cheque, pay order, ATM card and internet banking. If a bank or branch refuses an ADC/OTC-generated PSID, the notice directs the taxpayer to complain to the FBR helpline with the PSID number and bank or branch name.\nThe income tax payment challan records the tax year, payment nature, payment section, taxpayer particulars, amount of tax and particulars of payment. For withholding taxes, it includes the name of the withholding agent, total number of taxpayers and total tax deducted.\nThe online banking example uses TAX PAYMENTS as the bill payee type and FBR/PRA as the bill payee name. Enter the PSID, verify the payment details, review and confirm the payment, and complete the bank's OTP and email PIN authentication."
+    }
+  ]
+}

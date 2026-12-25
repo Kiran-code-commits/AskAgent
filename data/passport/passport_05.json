@@ -1,0 +1,15 @@
+{
+  "id": "passport_05",
+  "service": "passport",
+  "title": "Fast Track Passport Service (47 cities)",
+  "source_url": "https://dgip.gov.pk/updates/passport-fast-track.php",
+  "date": "2026-09-09",
+  "date_type": "page_last_modified",
+  "collected_on": "2026-11-23",
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Fast Track Passport Service Expansion of Fast Track Passport Service 06 January 2025 The Directorate General Immigration & Passports has expanded the Fast Track Passport Service to 26 additional cities , following its earlier expansion to 14 cities and an initial launch in 7 major cities . This service is now available in 47 cities across Pakistan, ensuring faster and more efficient service delivery nationwide. Fast Track cities (47): Islamabad, Rawalpindi, Lahore, Multan, Peshawar, Karachi, Quetta, Gujranwala, Faisalabad, Sialkot, Gujrat, Sheikhupura, Mandi-bahauddin, Narowal, Toba-Tek-Singh, Jhelum, Mardaan, Sukkur, Hyderabad, Pishin, Mastung, Attock, Chakwal, Sargodha, Bhalwal, Hafizabad, Mianwali, Bhakar, Kohat, D.I.Khan, Swat, Abbottabad, Banu, Hangu, Haripur, Batkhela, Swabi, Nowshera, Karak, Mansehra, Muzaffarabad, Mirpur (AJK), Bagh, Rawalakot (Poonch), Kotli, Sudhnoti, Bhimber."
+    }
+  ]
+}

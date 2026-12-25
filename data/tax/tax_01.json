@@ -1,0 +1,27 @@
+{
+  "id": "tax_01",
+  "service": "tax",
+  "title": "Register for Income Tax",
+  "source_url": "https://www.fbr.gov.pk/categ/register-income-tax/51147/30846/%2071149",
+  "date": "2026-11-30",
+  "date_type": "collection_date",
+  "collected_on": "2026-11-30",
+  "sections": [
+    {
+      "heading": "Requirements before Registration",
+      "text": "Before an individual enrolls with FBR, the information to prepare includes a CNIC, NICOP or passport number, a working mobile phone number, an active email address, nationality, residential address and accounting period. The additional information varies with the type of income. An individual who earns business income needs a business name and address and must identify the principal business activity. A salaried person needs the employer's name and National Tax Number (NTN). Someone receiving property income needs the address of the property. These are the particulars identified for an individual's income-tax e-enrollment."
+    },
+    {
+      "heading": "Company and Association of Persons",
+      "text": "For a company or an Association of Persons (AOP), FBR lists the entity's name, business name, business address, accounting period, business telephone number, email address and principal business activity. The principal officer's mobile number and the address of the industrial establishment or principal place of business are also among the required details. Depending on the entity, particulars may include its registration date and type. A company provides incorporation information; firms, trusts and societies have their respective formation or registration documents. Details of an authorized representative and, where applicable, directors, major shareholders or partners also form part of registration information. The page specifies identifying particulars and shareholding percentages for company directors and major shareholders holding 10% or more of shares. The entity types listed include public limited, private limited, unit trust, trust, NGO, society, small company and modaraba."
+    },
+    {
+      "heading": "Non-Resident Company with a Permanent Establishment",
+      "text": "A non-resident company with a permanent establishment in Pakistan must provide its company name, business address, accounting period, business phone number, principal business activity, and the address of its main business location. It also supplies branch registration number and date with SECP and information about the principal officer or authorized representative. The representative's appointment authority, mobile phone number and email address are included in the listed requirements."
+    },
+    {
+      "heading": "Non-Resident Company without a Permanent Establishment",
+      "text": "For a non-resident company without a permanent establishment, FBR lists company and foreign address information, director or trustee names and nationalities, accounting period, principal business activity, authorized representative details, an appointment authority letter and a tax registration or incorporation document from the relevant overseas regulator."
+    }
+  ]
+}

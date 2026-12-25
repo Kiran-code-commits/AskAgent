@@ -1,0 +1,27 @@
+{
+  "id": "tax_07",
+  "service": "tax",
+  "title": "Active Taxpayer List (ATL)",
+  "source_url": "https://www.fbr.gov.pk/categ/active-taxpayer-list-income-tax/51148/30859/71168",
+  "date": "2026-11-30",
+  "date_type": "collection_date",
+  "collected_on": "2026-11-30",
+  "sections": [
+    {
+      "heading": "Inclusion in ATL",
+      "text": "FBR explains that appearing in an Active Taxpayer List depends on filing an income-tax return for the tax year associated with that list. It gives historical examples: the ATL published in March 2021 corresponded to tax year 2020, and the ATL published in March 2022 corresponded to tax year 2021."
+    },
+    {
+      "heading": "Late Filing and ATL Inclusion",
+      "text": "The page explains a change introduced through Finance Act 2018 restricting inclusion where a return had not been filed by its prescribed date. It then describes Finance Act 2019 as allowing inclusion where the relevant return was filed after that date. FBR lists surcharge amounts for inclusion after the filing due date. These are the published amounts on the page: Rs. 1,000 for an individual, Rs. 10,000 for an Association of Persons, and Rs. 20,000 for a company."
+    },
+    {
+      "heading": "Other Listed Inclusion Cases",
+      "text": "FBR also addresses a company or AOP formed after the relevant June 30 where the entity's return is not yet due because of its incorporation or formation. The page additionally discusses joint bank accounts: such an account is treated as part of ATL if any joint holder qualifies for inclusion. For a minor's bank account, the listed rule refers to qualification of parents, guardians or someone who has deposited money into the account."
+    },
+    {
+      "heading": "Surcharge Payment — ATL",
+      "text": "For the Tax Year 2021 late-filer example, FBR directs taxpayers to select the Misc tax-payment nature when creating a PSID and choose Surcharge for ATL. The page states that late filers in that example are placed on ATL after the surcharge payment."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "passport_06",
+  "service": "passport",
+  "title": "Online Passport Service (e-Services Portal): who can apply, steps and time to apply",
+  "source_url": "https://onlinemrp.dgip.gov.pk/",
+  "date": "2026-11-23",
+  "date_type": "collection_date",
+  "collected_on": "2026-11-23",
+  "sections": [
+    {
+      "heading": "Announcements and notices",
+      "text": "DG I&P, in collaboration with NADRA, is pleased to announce the introduction of passport renewal services for the general public through the PakID mobile application. Citizens can now conveniently access and process passport services through PakID mobile app\nDG I&P announces the launch of the online passport biometric service via NADRA PAKID Mobile app. Now, Passport applicants can verify their fingerprints directly through the PAKID mobile application at the fingerprint upload stage replacing manual fingerprints capturing method. This addition is meant to simplify the process and support applicants in completing their online passport applications with greater ease.\nIMPORTANT NOTICE – e-Sahulat & Jazz Cash payment option available for Inland applicants\nIMPORTANT NOTICE – All Pakistanis are hereby informed that DG I&P has extended online MRP services for inland Pakistanis to apply for their Passports in renewal category only\nIMPORTANT NOTICE:Inland Online Pakistani applicants can apply for renewal of their Passports only. Temporarily Passports of Inland Pakistani Applicants will be delivered to their selected Passport Office.\nAdditionally, Online Overseas applicants are hereby informed that all kinds of Renewal, Type “New” for Newly Born (Upto 2 Years), Reprint, Damaged, Lost and Exhaust and Modification (i.e For Female applicants change in surname and marital status/ profession change) in the OnlineMRP Web Portal are being processed for Overseas Pakistanis"
+    },
+    {
+      "heading": "Important Announcement",
+      "text": "e-Services Portal is the front door to Directorate General Immigration and Passports’ online services for Pakistani citizens at home and around the world. You can use e-Services Portal to:\nServices available on the portal (Overseas Pakistanis only): Reprint Damaged; Reprint Lost; Reprint Exhausted; Type “New” for Newly Born (up to 2 years); Partial Modification (for newly married female applicants).\nIf you are visiting this website for the first time and are intending to apply for a machine readable passport, you may spend a few minutes reading this advisory."
+    },
+    {
+      "heading": "Requirements for Passport",
+      "text": "Before applying please have the following ready:\nSupporting documents.\nPhotograph up to 20KB captured as explained in the Photograph Tutorial.\nFingerprint form, filled as explained in the Fingerprint Tutorial.\nValid Credit Card for online payment of your application fee.\nNOTE:Kindly contact customer service (Contact Us) if you encounter any problems completing your application."
+    },
+    {
+      "heading": "Online Application",
+      "text": "You are now ready to apply online.\nNow, you have to:\nClick on the Get Started button.\nRegister your account :\nIn case you are within Pakistan, an SMS and email code will be sent to you for registration.\nIn case you are abroad all required codes will be sent via email only.\nNOTE:Users already registered in Pak-identity system can log in from their registered Pak-identity “Username” and “Password”\nCreate an application for your machine readable passport and provide details for your application.\nProvide your address for machine readable passport delivery.\nPay Fee through a Credit Card/Debit Card (Visa/Master only).\nNOTE:DGI&P has a NO REFUND POLICY against any application initiated/submitted for issuance of Machine readable passport. Applicant is requested to thoroughly review information and guidelines provided in the website\nProvide the required personal details.\nNOTE:: Currently the home delivery option is only available for overseas Pakistanis\nFor inland applicants passports will be delivered at preferred RPOs/EPOs\nProvide your present and permanent addresses.\nUpload your photograph.\nUpload the supporting documents required by the application.\nDownload the form, capture the 4 fingerprints asked by the system.\nSet the scanner at 600 DPI, JPEG/JPG and Grayscale. Scan and upload the form.\nReview the information you provided, sign the declaration and then submit the application."
+    },
+    {
+      "heading": "How long will the Online Application Process take?",
+      "text": "The following table shows the approximate time taken to complete an online application, assuming that you fulfill all the prerequisites.\nEstimated Completion Time (assuming all prerequisites are ready):\n- Register user: 2 min\n- Select application category: 1 min\n- Give passport delivery details: 1 min\n- Pay fee: 2 min\n- Provide personal information: 1 min\n- Provide Address details: 2 min\n- Upload photograph: 1 min\n- Upload supporting documents: 1 min\n- Print, scan and upload fingerprint form: 5 min\n- Review and Submit application: 0.5 min\n- Total estimated time: 16.5 min"
+    }
+  ]
+}

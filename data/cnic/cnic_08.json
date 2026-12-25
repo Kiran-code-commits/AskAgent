@@ -1,0 +1,15 @@
+{
+  "id": "cnic_08",
+  "service": "cnic",
+  "title": "Registration Policy (RP-6.0.2) - Office Mistake of Identity Documents (Page 20) - NADRA",
+  "source_url": "https://www.nadra.gov.pk/assests/downloadsPdf/registration-policy-6-0-2-english.pdf",
+  "date": "2026-09-18",
+  "date_type": "published",
+  "collected_on": "2026-11-29",
+  "sections": [
+    {
+      "heading": "Office Mistake Requirements",
+      "text": "For Resident & Non-resident Citizen\n1. Initiation of the case by OIC in Office Mistake, if a case is rejected in QC or due to any other reason requiring reprocessing or office mistake is reported by applicant.\n2. No document and attestation required.\n3. Applicant presence is not required except where biometrics or signatures re-capturing are mandatory.\nRemarks:\nI. OIC / case officer shall ensure that valid reference Tracking ID is captured while issuing token in office fault category.\nII. ID documents issued with incorrect information shall be processed in office mistake in specific field(s) any time the request is received / case is highlighted.\nIII. OIC DAU shall initiate the rejected cases within three (03) days of rejection (where applicable).\nIV. Cases where presence of applicant is required e.g. QC rejected for photo and signature etc., OIC shall contact the applicant and process the case accordingly.\nV. Office Mistake can be processed from any DAU in executive category (free of cost)."
+    }
+  ]
+}

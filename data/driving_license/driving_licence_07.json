@@ -1,0 +1,35 @@
+{
+  "id": "driving_licence_07",
+  "service": "driving_licence",
+  "title": "Punjab Driving License Digital Services: e-License Download, License Verification, and Application Tracking",
+  "source_url": "https://dlims.punjab.gov.pk/track",
+  "date": "2026-11-23",
+  "date_type": "published",
+  "collected_on": "2026-11-27",
+  "sections": [
+    {
+      "heading": "Track License Portal Interface",
+      "text": "Track License\nEnter CNIC/PASSPORT *: CNIC/Passport without dashes\nTracking Result"
+    },
+    {
+      "heading": "Verify License Portal Interface (https://dlims.punjab.gov.pk/verify)",
+      "text": "Verify License\nLicense Type Options: Regular License, International License, Juvenile License\nEnter CNIC/Passport *: CNIC/Passport without dashes\nLicense Number *: Please Enter License Number\nOnline Verification"
+    },
+    {
+      "heading": "1. OVERVIEW OF DIGITAL DRIVING LICENSE SERVICES",
+      "text": "All online driving license services across Punjab (including Lahore, Rawalpindi, Faisalabad, Multan, and Gujranwala) are centrally managed through the Driving License Information Management System (DLIMS 2.0) and the integrated Dastak Citizen Services Portal (\"Maryam Ki Dastak - One Window for All Government Services\").\nThrough these unified digital platforms, citizens and law enforcement authorities can access three core self-service features without visiting a licensing center:\n- Real-Time Application Tracking (checking printing and courier dispatch status)\n- Online & SMS Driving License Verification (confirming authenticity and validity)\n- Digital e-License Generation and PDF Download (legally recognized QR-coded license)"
+    },
+    {
+      "heading": "2. TRACK LICENSE APPLICATION STATUS",
+      "text": "Applicants who have submitted a request for a new regular license, renewal, duplicate card, or international driving permit can monitor the real-time processing and courier dispatch status of their physical card.\nStep-by-Step Tracking Process:\n- Step 1: Go to the Portal\nOpen the official DLIMS Punjab website (dlims.punjab.gov.pk) and select the \"Track Application\" option from the main navigation bar.\n- Step 2: Enter Identification Details\nInput your 13-digit Computerized National Identity Card (CNIC) number or your Passport number without any dashes or spaces.\n- Step 3: Verify Captcha & Submit\nSolve the simple arithmetic security captcha displayed on the screen and click \"Track License\" to view the current stage of your application (such as under verification, approved, card printed, or dispatched via courier)."
+    },
+    {
+      "heading": "3. VERIFY AN EXISTING DRIVING LICENSE",
+      "text": "Citizens, employers, and traffic authorities can verify the authenticity, issue date, expiry date, and authorized vehicle categories of an existing Punjab driving license (Regular, International, or Juvenile).\nA. Online Portal Verification:\n- Step 1: Go to the Portal\nVisit the main DLIMS Punjab website (dlims.punjab.gov.pk) or the Dastak Services Portal and click on \"Verify License.\"\n- Step 2: Select License Type\nChoose the relevant license category from the dropdown menu: Regular License, International License, or Juvenile Permit.\n- Step 3: Enter Credentials & Submit\nProvide both your 13-digit CNIC number (entered without dashes) and your official Driving License Number, then submit the form to view the verified government record.\nB. Alternative SMS Verification (8583):\nCitizens without internet access can also verify their driving license status via SMS from any mobile network in Pakistan:\n- Open your mobile messaging app and type: CDL [Your 13-digit CNIC without dashes] (for example: CDL 3520212345671).\n- Send the message to 8583 to receive an automated official reply detailing your license validity and status."
+    },
+    {
+      "heading": "4. GENERATE & DOWNLOAD DIGITAL E-LICENSE",
+      "text": "Once a driving license application is officially approved in the DLIMS database, the applicant can immediately download a legally valid, QR-coded electronic driving license (e-License) while waiting for the physical smart card to arrive by courier.\nStep-by-Step e-License Download Process:\n- Step 1: Go to the Portal\nNavigate to the \"e-License\" section on the DLIMS Punjab portal (dlims.punjab.gov.pk) or open the Dastak mobile application.\n- Step 2: Enter Required Details\nSelect your license type, then accurately enter your 13-digit CNIC number (or Passport number) along with your Date of Birth.\n- Step 3: Generate & Save PDF\nSubmit the form to generate your digital license card containing a scannable verification QR code, and download the PDF file to your smartphone for offline access during traffic inspections."
+    }
+  ]
+}

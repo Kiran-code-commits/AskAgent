@@ -1,0 +1,59 @@
+{
+  "id": "cnic_06",
+  "service": "cnic",
+  "title": "Fee Structure - NADRA",
+  "source_url": "https://www.nadra.gov.pk/feeStructure",
+  "date": "2026-11-23",
+  "date_type": "page_last_modified",
+  "collected_on": "2026-11-29",
+  "sections": [
+    {
+      "heading": "Processing Fee and Timeline for CNIC, Smart CNIC, CRC, FRC and Cancellation Certificate (Fees)",
+      "text": "Identity Document Type | Priorities: Normal | Urgent | Executive\nNew CNIC | Normal: 0/-, 15 days | Urgent: 1,150/-, 12 days | Executive: 2,150/-, 06 days\nCNIC Modification | Normal: 400/-, 15 days | Urgent: 1,150/-, 12 days | Executive: 2,150/-, 06 days\nDuplicate CNIC | Normal: 400/-, 15 days | Urgent: 1,150/-, 12 days | Executive: 2,150/-, 06 days\nCNIC Renewal | Normal: 400/-, 15 days | Urgent: 1,150/-, 12 days | Executive: 2,150/-, 06 days\nNew Smart NIC | Normal: 750/-, 31 days | Urgent: 1,500/-, 23 days | Executive: 2,500/-, 09 days\nSmart NIC Modification | Normal: 750/-, 31 days | Urgent: 1,500/-, 23 days | Executive: 2,500/-, 09 days\nSmart NIC Duplicate | Normal: 750/-, 31 days | Urgent: 1,500/-, 23 days | Executive: 2,500/-, 09 days\nSmart NIC Renewal | Normal: 750/-, 31 days | Urgent: 1,500/-, 23 days | Executive: 2,500/-, 09 days\nCNIC/CRC Cancellation (due to death) | Normal: 0, 1 days | Urgent: - | Executive: -\nCRC (All categories) | Normal: PKR 50/-, 7 days | Urgent: - | Executive: PKR 500/-, 01 days\nFRC (Alpha / Beta / Gama family) | Normal: - | Urgent: - | Executive: PKR 1000/-, 01 days\nFRC (Both) | Normal: - | Urgent: - | Executive: PKR 2000/-, 01 days"
+    },
+    {
+      "heading": "Processing Fee and Timeline for Smart NICOP (in USD*) Zone A (USA and Europe)",
+      "text": "Identity Document Type | Priorities: Normal | Urgent | Executive\nNew Smart NICOP | Normal: USD 39/-, 31 days | Urgent: USD 57/-, 23 days | Executive: USD 75/-, 09 days\nSmart NICOP Modification | Normal: USD 39/-, 31 days | Urgent: USD 57/-, 23 days | Executive: USD 75/-, 09 days\nSmart NICOP Duplicate | Normal: USD 39/-, 31 days | Urgent: USD 57/-, 23 days | Executive: USD 75/-, 09 days\nSmart NICOP Renewal | Normal: USD 39/-, 31 days | Urgent: USD 57/-, 23 days | Executive: USD 75/-, 09 days\nNICOP Cancellation (due to death) | Normal: USD 0/-, 01 day | Urgent: - | Executive: -"
+    },
+    {
+      "heading": "Processing Fee and Timeline for Smart NICOP (in USD*) Zone B (Middle East and Africa)",
+      "text": "Identity Document Type | Priorities: Normal | Urgent | Executive\nNew Smart NICOP | Normal: USD 20/-, 31 days | Urgent: USD 30/-, 23 days | Executive: USD 40/-, 09 days\nSmart NICOP Modification | Normal: USD 20/-, 31 days | Urgent: USD 30/-, 23 days | Executive: USD 40/-, 09 days\nSmart NICOP Duplicate | Normal: USD 20, 31 days | Urgent: USD 30, 23 days | Executive: USD 140, 09 days\nSmart NICOP Renewal | Normal: USD 20/-, 31 days | Urgent: USD 30/-, 23 days | Executive: USD 40/-, 09 days\nNICOP/CNIC/CRC Cancellation (due to Nationality Surrender) | Normal: USD 0, 01 day | Urgent: - | Executive: -\nNICOP/CNIC/CRC Cancellation (due to Nationality Surrender) | Normal: - | Urgent: - | Executive: USD 15, 02 days"
+    },
+    {
+      "heading": "Processing Fee and Timeline for Smart POC (in USD*)",
+      "text": "Identity Document Type | Priorities: Normal | Urgent | Executive\nNew POC | Normal: USD 150/-, 31 days | Urgent: USD 200/-, 23 days | Executive: USD 250/-, 09 days\nPOC Modification | Normal: USD 200/-, 31 days | Urgent: USD 250/-, 23 days | Executive: USD 300/-, 09 days\nPOC Duplicate | Normal: USD 200/-, 31 days | Urgent: USD 250/-, 23 days | Executive: USD 300/-, 09 days\nPOC Renewal | Normal: USD 150/-, 31 days | Urgent: USD 200/-, 23 days | Executive: USD 250/-, 09 days\nPOC Cancellation (due to death) | Normal: - | Urgent: - | Executive: USD 25, 02 days\nPOC Cancellation due to Divorce | Normal: - | Urgent: - | Executive: USD 25, 02 days\nPOC Cancellation due to surrender of Nationality | Normal: - | Urgent: - | Executive: USD 15, 02 days"
+    },
+    {
+      "heading": "Updating Non-Printable Fields",
+      "text": "Document Type | Fee | Timelines\nCNIC / NICOP (From NRC) | RS. 100/- | 02 days\nCNIC / NICOP (From PakID Mobile App) | USD 5/- | 02 days\nPOC | USD 30/- | 02 days"
+    },
+    {
+      "heading": "Clearance of Multiple Identity Cards",
+      "text": "Identity Document Type | Normal | Executive | Region\nSimilar Particular or particular with slight difference | USD 10/- | - | Zone (A, B)\nWith different particular | USD 250/- | USD 500/- | Zone A countries\nWith different particular | USD 120/- | USD 200/- | Zone B countries\nSimilar Particular or particular with slight difference | PKR 1,000/- | PKR 20,000/- | Inland\nWith different particular | PKR 10,000/- | PKR 20,000/- | Inland"
+    },
+    {
+      "heading": "Processing Fee for Age Modification in ID Cards",
+      "text": "Document Type | Inland | Abroad\nUp to 1 year | RS. 1,000/- | USD 15/-\nMore than 1 year and up to 2 years | 2,000/- | USD 25/-\nMore than 2 years and up to 3 years | 3,000/- | USD 40/-\nMore than 3 years | 5,000/- | USD 65/-\nSecond time age change | 10,000/- | USD 125/-"
+    },
+    {
+      "heading": "Processing fee for issuance of Succession Certificate and decline on processed application",
+      "text": "Descriptions | For asset worth equal to and more than Rs. 100,000/- | For asset worth less than Rs. 100,000/-\nNew / Fresh application | Rs. 20,000/- and Rs. 22,000/- in case of Sindh | Rs. 10,000/-\nDuplicate Application | Rs. 5,000/- | Rs. 5,000/-\nAmended Application | Rs. 5,000/- | Rs. 5,000/-\nDecline on Processed application | Rs. 15,000/- | Rs. 15,000/-\nOffice Mistake | Free of Cost | Free of Cost"
+    },
+    {
+      "heading": "Delivery Charges (ID Cards)",
+      "text": "Abroad Delivery: Varies from country to country\nWithin Pakistan: PKR 165/-"
+    },
+    {
+      "heading": "Validity Period of ID Cards and Certificates",
+      "text": "Description of Card | Validity Period\nCNIC, Smart CNIC / NICOP for Adults | 10 years\nSmart NICOP for minors | 10 years\nSmart NICOP for minors above 14 years of age | 10 years\nSmart NICOP for minors below 14 years of age | For 10 years or 18 years (Whichever comes first)\nJuvenile Card | Upon attaining the age of 10 and 18 years\nCRC | Attaining the age of 3 or 10 or 18 years\nSmart POC (Ex-Pakistani, Parents based, FPO family members based) | 07 years\nSmart POC (Spouse based) | 05 years"
+    },
+    {
+      "heading": "Important Notice (PakID)",
+      "text": "- Fee will be charged in PKR after applicable currency conversion.\n- Normal/Urgent/Executive category timeline will start after fee payment"
+    },
+    {
+      "heading": "Procedure of Multiple/duplicate (International)",
+      "text": "1. Affidavit/declaration as per attached specimen.\n2. Applicant will deposit the fee in NADRA online account.\nBank Details for Fee Deposit:\nBank Name: Bank Limited\nBranch: Foreign Office Branch, Islamabad\nIBAN No: PK45 HABB 0004 6000 5101 0801\nSwift Code: HABBPKKA\nThe applicants can directly forward their affidavits and fee receipt through an email at dup.op@nadra.gov.pk for further processing.\n- Fee may be paid in PKR, based on the official conversion rate applicable on the application date."
+    }
+  ]
+}

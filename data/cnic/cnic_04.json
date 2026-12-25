@@ -1,0 +1,23 @@
+{
+  "id": "cnic_04",
+  "service": "cnic",
+  "title": "NADRA Registration Policy (Version: RP-6.0.2) - Conversion, Re-Print, Renewal",
+  "source_url": "https://www.nadra.gov.pk/assests/downloadsPdf/registration-policy-6-0-2-english.pdf",
+  "date": "2026-09-18",
+  "date_type": "published",
+  "collected_on": "2026-11-28",
+  "sections": [
+    {
+      "heading": "Conversion Requirements",
+      "text": "From Teslin to SMART card OR (SCNIC to SNICOP or vice versa)\n1. Application by applicant and CNIC/NICOP number\n2. Pakistani / Foreign passport or Residence permit or Work permit or Travel document or Undertaking \"A\" duly attested by Pakistan Embassy / mission (for non-residents only)\n3. No attestation is required\nFor CRC to Juvenile card / CNIC / SNIC / SNICOP\nJuvenile Card to CNIC/SNIC/SNICOP\n1. Application by / on behalf of CRC / Juvenile card holder\n2. CRC / Juvenile card number\n3. Pakistani / Foreign passport or Residence permit or Travel document or Undertaking \"A\" duly attested by Pakistan Embassy / Mission (for Non-resident citizens only)\n4. Biometric verification by Parent(s) OR Sibling(s) (Above 18) OR Guardian OR Attestation of CNICF as per Regulation 9 (a-h) OR Verification of Application Form by an ID holder (for non-resident citizens applying from abroad except Juvenile card)\nRemarks:\nI. Any change in particular(s) should be handled as per relevant standards of change.\nII. Biometrics (photograph, fingerprints and IRIS) will be captured and updated.\nIII. Previously issued original identity document will be submitted by applicant and will be punched / defaced on photo and returned to applicant. If Original ID Card is not available, then applicant has to submit system generated undertaking with signature."
+    },
+    {
+      "heading": "Reprint Lost and Renewal of Identity Documents",
+      "text": "Reprint and Renewal of card is carried out under Rule 13 (2) and Rule 12 of NIC Rules 2002, simultaneously, whereas, a CRC is renewed under Rule 18(4) of said rules upon termination of validity i.e. attaining the age of three (03) and ten (10) years. A citizen shall at any time but not later than one month after the date of expiry or early termination of validity period, must apply for renewal of his / her identity document. Requirements for duplicate and renewal of identity document for a resident citizen or Non-resident citizen or intending to be non-resident are mentioned below: -"
+    },
+    {
+      "heading": "Re-print/Renewal Requirements",
+      "text": "Resident\n1. Application by applicant\n2. CNIC / NICOP / CRC / Juvenile card number\n3. No other document will be required\n4. Attestation is not required\nNon-Resident\n1. Application by applicant\n2. NICOP number AND Pakistani / Foreign passport or Residence permit or Travel document or Undertaking \"A\" duly attested by Pakistan Embassy/mission\n3. Attestation is not required\nRemarks:\nI. Any change in data is not allowed.\nII. Biometrics (photograph, fingerprints and IRIS) will be captured and updated.\nIII. Presence of children for CRC, if CRC is previously issued without Biometrics or CRC is expired.\nIV. Previously issued original identity document will be submitted by applicant and will be punched / defaced on photo and returned to applicant. If Original ID Card is not available, then applicant has to submit system generated undertaking with signature."
+    }
+  ]
+}

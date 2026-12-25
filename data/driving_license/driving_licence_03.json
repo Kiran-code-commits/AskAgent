@@ -1,0 +1,27 @@
+{
+  "id": "driving_licence_03",
+  "service": "driving_licence",
+  "title": "Punjab Driving License Renewal Rules, Late Fines, and Online Application Guide",
+  "source_url": "https://dlims.punjab.gov.pk/",
+  "date": "2026-11-23",
+  "date_type": "published",
+  "collected_on": "2026-11-27",
+  "sections": [
+    {
+      "heading": "1. RENEWAL OVERVIEW AND GENERAL RULES",
+      "text": "In Punjab, Pakistan, citizens can renew an expired or expiring regular driving license for a validity period of 1 to 5 years online through the DLIMS 2.0 Portal (dlims.punjab.gov.pk) or in person at any City Traffic Police Khidmat Markaz.\nKey Renewal Rules:\n- 30-Day Grace Period: Driving license renewal includes a 30-day grace period immediately following the expiration date before tiered late fines are imposed.\n- Multi-Year Renewal Calculation: Multi-year renewals (2, 3, 4, or 5 years) multiply the annual base renewal fee by the number of years selected, plus a one-time Rs. 480 courier fee for home card delivery.\n- Tiered Multi-Year Late Penalty Rule: For delays spanning multiple years past expiration, the full 1-year late fine is charged for each completed overdue year, plus the applicable monthly tier fine (1–3 months or 3 months–1 year) for any remaining overdue months.\n- Combined Categories Rule: When renewing a license with multiple vehicle categories (such as Motorcycle + Motorcar or Motorcycle + LTV), the fee and penalty of the highest-priced vehicle category apply rather than summing separate fees.\n- Missing Original License Rule: If an applicant applies for renewal without their original physical driving license card, the prescribed duplicate license fee (Rs. 100 to Rs. 200 depending on category) is added to the renewal charges."
+    },
+    {
+      "heading": "2. 1-YEAR RENEWAL FEES & LATE FINES (PUNJAB)",
+      "text": "The following official charges (in Pakistani Rupees, Rs.) apply per vehicle category, including the Rs. 480 courier delivery charge:\n- Regular driving license renewal, Motorcycle (M/Cycle), 1 year validity: annual renewal fee Rs. 450; fine (1–3 months late) Rs. 225; fine (3 months–1 year late) Rs. 450; fine (per full year late) Rs. 1,125; courier fee Rs. 480; total without fine Rs. 930.\n- Regular driving license renewal, Rickshaw, 1 year validity: annual renewal fee Rs. 400; fine (1–3 months late) Rs. 200; fine (3 months–1 year late) Rs. 400; fine (per full year late) Rs. 1,000; courier fee Rs. 480; total without fine Rs. 880.\n- Regular driving license renewal, Car / Jeep, M/Cycle + M/Car, or Agriculture, 1 year validity: annual renewal fee Rs. 1,350; fine (1–3 months late) Rs. 675; fine (3 months–1 year late) Rs. 1,350; fine (per full year late) Rs. 3,375; courier fee Rs. 480; total without fine Rs. 1,830.\n- Regular driving license renewal, Tractor (Agricultural), 1 year validity: annual renewal fee Rs. 980; fine (1–3 months late) Rs. 475; fine (3 months–1 year late) Rs. 950; fine (per full year late) Rs. 2,375; courier fee Rs. 480; total without fine Rs. 1,430.\n- Regular driving license renewal, Tractor (Commercial), 1 year validity: annual renewal fee Rs. 1,400; fine (1–3 months late) Rs. 700; fine (3 months–1 year late) Rs. 1,400; fine (per full year late) Rs. 3,500; courier fee Rs. 480; total without fine Rs. 1,880.\n- Regular driving license renewal, LTV, HTV, LTV + PSV, HTV + PSV, M/Cycle + LTV, M/Cycle + PSV, or M/Cycle + LTV + Tractor Commercial, 1 year validity: annual renewal fee Rs. 1,850; fine (1–3 months late) Rs. 925; fine (3 months–1 year late) Rs. 1,850; fine (per full year late) Rs. 4,625; courier fee Rs. 480; total without fine Rs. 2,330.\n- Regular driving license renewal, Invalid Carriage, 1 year validity: annual renewal fee Free; fine (1–3 months late) Free; fine (3 months–1 year late) Free; fine (per full year late) Free; courier fee Rs. 480; total without fine Rs. 480."
+    },
+    {
+      "heading": "3. REQUIRED DOCUMENTS FOR RENEWAL",
+      "text": "Applicants must provide the following documents when renewing their driving license:\n- Original CNIC: Must be valid and unexpired.\n- Original Driving License: Must be presented or uploaded; if lost or unavailable, an additional duplicate fee (Rs. 100–200 depending on vehicle category) applies.\n- Medical Fitness Certificate: Mandatory for applicants aged 50 years or older and for all commercial driving license categories (such as LTV, HTV, PSV, and Commercial Tractor)."
+    },
+    {
+      "heading": "4. HOW TO RENEW A DRIVING LICENSE ONLINE",
+      "text": "1. Create or Log In to Your Account: Visit the official DLIMS 2.0 Portal (dlims.punjab.gov.pk) or open the Punjab Police Pakistan / Dastak mobile application.\n2. Select Renewal: Navigate to the License tab and choose \"Renewal\" under the Regular License menu.\n3. Upload Documents and Pay via PSID: Enter your driving license details, upload a recent photograph and required documents, and generate a unique Payment Slip Identification (PSID) token to pay the exact calculated fee via mobile banking, ATM, bank branch, JazzCash, or Easypaisa."
+    }
+  ]
+}

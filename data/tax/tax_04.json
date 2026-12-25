@@ -1,0 +1,43 @@
+{
+  "id": "tax_04",
+  "service": "tax",
+  "title": "Income Tax Ordinance, 2001 amended up to 30 June 2026",
+  "source_url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+  "date": "2026-11-30",
+  "date_type": "collection_date",
+  "collected_on": "2026-11-30",
+  "sections": [
+    {
+      "heading": "Normal Tax Year",
+      "text": "The normal tax year is a period of twelve months ending on 30 June. It is designated by the calendar year in which that period ends."
+    },
+    {
+      "heading": "Special Tax Year",
+      "text": "A special tax year is a period of twelve months other than the normal tax year."
+    },
+    {
+      "heading": "Income Tax Return Filing Deadlines for Companies",
+      "text": "A company whose tax year ends between 1 January and 30 June must furnish its return by 31 December following the end of that tax year. Other companies must furnish their returns by 30 September following the end of their tax year."
+    },
+    {
+      "heading": "Income Tax Return Filing Deadlines for Individuals and AOPs",
+      "text": "Salaried individuals filing electronically and other persons other than companies must furnish their returns by 30 September following the end of the relevant tax year. A wealth statement required under section 116(2) is due on the applicable return filing deadline."
+    },
+    {
+      "heading": "Penalties for Late Filing",
+      "text": "Failure to furnish a return under section 114 by its due date attracts the higher of 0.1% of tax payable for each day of default or Rs. 1,000 for each day of default. The minimum penalty is Rs. 10,000 for an individual with at least 75% of income from salary and Rs. 50,000 in other cases. The maximum penalty shall not exceed 200% of tax payable in a tax year."
+    },
+    {
+      "heading": "Reduction in Late Filing Penalties",
+      "text": "The penalty is reduced by 75%, 50% or 25% where the return is filed within one, two or three months respectively after the due date or extended due date."
+    },
+    {
+      "heading": "Active Taxpayer List Surcharge",
+      "text": "The surcharge specified under section 182A for inclusion in the Active Taxpayer List after late filing is Rs. 100,000 for a company, Rs. 50,000 for an association of persons and Rs. 25,000 for an individual, without prejudice to other liabilities."
+    },
+    {
+      "heading": "Exemption from ATL Surcharge",
+      "text": "The surcharge condition does not apply to an individual furnishing the prescribed undertaking before the Commissioner not to purchase, acquire or otherwise obtain ownership or beneficial interest in any property for six months from furnishing the undertaking."
+    }
+  ]
+}

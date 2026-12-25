@@ -1,0 +1,31 @@
+{
+  "id": "passport_08",
+  "service": "passport",
+  "title": "Online Application: Photograph Requirements",
+  "source_url": "https://onlinemrp.dgip.gov.pk/photo-requirements",
+  "date": "2026-11-23",
+  "date_type": "collection_date",
+  "collected_on": "2026-11-23",
+  "sections": [
+    {
+      "heading": "Capturing and uploading the photograph",
+      "text": "Capturing and Uploading Your Photograph\nAs part of your online application in e-Services Portal , you have to capture your photograph, up to 20KB, and then upload it to the application. The following short video explains how to capture photos that meet specific criteria for successful processing.\nAccepted formats: .jpg, .jpeg, .png (Max size: 20KB).\n[The video is not included in this document. See the official page: https://onlinemrp.dgip.gov.pk/photo-requirements]"
+    },
+    {
+      "heading": "Photo size",
+      "text": "Your photos must be professionally taken and should be 45 millimeters (mm) high by 35mm wide.\nNOTE: :You can't use photos that have been cut down from larger pictures. Also please make sure that the pictures are not edited in any other software like photoshop\nYour photos must:\n- Not be more than 6-months old\n- Be in sharp focus and clear\n- Be taken against a plain white background\n- Must show a close-up of your full head and shoulders\n- Must be only of you with no other objects or people in the photograph\n- Must comply to the following dimension diagram\nDimension diagram labels: 35mm, 45mm, “At least 29mm - No more than 34mm”."
+    },
+    {
+      "heading": "Photos may be rejected unless they show you",
+      "text": "- Facing forward and looking straight at the camera\n- With a neutral expression and your mouth closed\n- Without anything covering the face\n- In clear contrast to the background\n- With eyes open, visible and free from reflection or glare from glasses\n- With your eyes not covered by sunglasses, tinted glasses, glasses frames or hair\n- Without any 'red eye'\n- Without any shadows in the picture"
+    },
+    {
+      "heading": "Photograph file size",
+      "text": "The digital file size of the photograph should not exceed 20KB."
+    },
+    {
+      "heading": "Help guides (PDF)",
+      "text": "- A quick reference guide on photograph capture is available in PDF format also.\n- A quick reference guide on how to attach documents to an application is available in PDF format also.\n[The PDF guides are not included in this document. See the official page: https://onlinemrp.dgip.gov.pk/photo-requirements]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "passport_09",
+  "service": "passport",
+  "title": "Application Fee: Online Machine Readable Passport",
+  "source_url": "https://onlinemrp.dgip.gov.pk/fee-details",
+  "date": "2026-11-23",
+  "date_type": "collection_date",
+  "collected_on": "2026-11-23",
+  "sections": [
+    {
+      "heading": "Application Fee",
+      "text": "The following table outlines the cost involved in applying for your passport online. Fees for Processing of Machine Readable Passport."
+    },
+    {
+      "heading": "Inland Passport Application: MRP Fee for 05 YEARS Validity",
+      "text": "Service Charges: Rs.1000 (Inclusive of taxes).\nInland Passport Application, MRP Fee for 05 YEARS Validity, Normal (36-Pages): Fee Rs.4,500/-; Service Charges Rs.1000 (Inclusive of taxes); Total (incl. taxes) Rs.5,500/-.\nInland Passport Application, MRP Fee for 05 YEARS Validity, Urgent (36-Pages): Fee Rs.7,500/-; Service Charges Rs.1000 (Inclusive of taxes); Total (incl. taxes) Rs.8,500/-.\nInland Passport Application, MRP Fee for 05 YEARS Validity, Normal (72-Pages): Fee Rs.8,200/-; Service Charges Rs.1000 (Inclusive of taxes); Total (incl. taxes) Rs.9,200/-.\nInland Passport Application, MRP Fee for 05 YEARS Validity, Urgent (72-Pages): Fee Rs.13,500/-; Service Charges Rs.1000 (Inclusive of taxes); Total (incl. taxes) Rs.14,500/-.\nInland Passport Application, MRP Fee for 05 YEARS Validity, Normal (100-Pages): Fee Rs.9,000/-; Service Charges Rs.1000 (Inclusive of taxes); Total (incl. taxes) Rs.10,000/-.\nInland Passport Application, MRP Fee for 05 YEARS Validity, Urgent (100-Pages): Fee Rs.18,000/-; Service Charges Rs.1000 (Inclusive of taxes); Total (incl. taxes) Rs.19,000/-."
+    },
+    {
+      "heading": "Inland Passport Application: MRP Fee for 10 YEARS Validity",
+      "text": "Service Charges: Rs.1000 (Inclusive of taxes).\nInland Passport Application, MRP Fee for 10 YEARS Validity, Normal (36-Pages): Fee Rs.6,700/-; Service Charges Rs.1000 (Inclusive of taxes); Total (incl. taxes) Rs.7,700/-.\nInland Passport Application, MRP Fee for 10 YEARS Validity, Urgent (36-Pages): Fee Rs.11,200/-; Service Charges Rs.1000 (Inclusive of taxes); Total (incl. taxes) Rs.12,200/-.\nInland Passport Application, MRP Fee for 10 YEARS Validity, Normal (72-Pages): Fee Rs.12,400/-; Service Charges Rs.1000 (Inclusive of taxes); Total (incl. taxes) Rs.13,400/-.\nInland Passport Application, MRP Fee for 10 YEARS Validity, Urgent (72-Pages): Fee Rs.20,200/-; Service Charges Rs.1000 (Inclusive of taxes); Total (incl. taxes) Rs.21,200/-.\nInland Passport Application, MRP Fee for 10 YEARS Validity, Normal (100-Pages): Fee Rs.13,500/-; Service Charges Rs.1000 (Inclusive of taxes); Total (incl. taxes) Rs.14,500/-.\nInland Passport Application, MRP Fee for 10 YEARS Validity, Urgent (100-Pages): Fee Rs.27,000/-; Service Charges Rs.1000 (Inclusive of taxes); Total (incl. taxes) Rs.28,000/-."
+    },
+    {
+      "heading": "Overseas Passport Application: MRP Fee for 05 YEARS Validity",
+      "text": "Service Charges: Rs.2500 (+ Applicable taxes).\nOverseas Passport Application, MRP Fee for 05 YEARS Validity, Normal (36-Pages): Fee Rs.4,500/-; Service Charges Rs.2500 (+ Applicable taxes); Total (excl. taxes) Rs.7,000/-.\nOverseas Passport Application, MRP Fee for 05 YEARS Validity, Urgent (36-Pages): Fee Rs.7,500/-; Service Charges Rs.2500 (+ Applicable taxes); Total (excl. taxes) Rs.10,000/-.\nOverseas Passport Application, MRP Fee for 05 YEARS Validity, Normal (72-Pages): Fee Rs.8,200/-; Service Charges Rs.2500 (+ Applicable taxes); Total (excl. taxes) Rs.10,700/-.\nOverseas Passport Application, MRP Fee for 05 YEARS Validity, Urgent (72-Pages): Fee Rs.13,500/-; Service Charges Rs.2500 (+ Applicable taxes); Total (excl. taxes) Rs.16,000/-.\nOverseas Passport Application, MRP Fee for 05 YEARS Validity, Normal (100-Pages): Fee Rs.9,000/-; Service Charges Rs.2500 (+ Applicable taxes); Total (excl. taxes) Rs.11,500/-.\nOverseas Passport Application, MRP Fee for 05 YEARS Validity, Urgent (100-Pages): Fee Rs.18,000/-; Service Charges Rs.2500 (+ Applicable taxes); Total (excl. taxes) Rs.20,500/-."
+    },
+    {
+      "heading": "Overseas Passport Application: MRP Fee for 10 YEARS Validity",
+      "text": "Service Charges: Rs.2500 (+ Applicable taxes).\nOverseas Passport Application, MRP Fee for 10 YEARS Validity, Normal (36-Pages): Fee Rs.6,700/-; Service Charges Rs.2500 (+ Applicable taxes); Total (excl. taxes) Rs.9,200/-.\nOverseas Passport Application, MRP Fee for 10 YEARS Validity, Urgent (36-Pages): Fee Rs.11,200/-; Service Charges Rs.2500 (+ Applicable taxes); Total (excl. taxes) Rs.13,700/-.\nOverseas Passport Application, MRP Fee for 10 YEARS Validity, Normal (72-Pages): Fee Rs.12,400/-; Service Charges Rs.2500 (+ Applicable taxes); Total (excl. taxes) Rs.14,900/-.\nOverseas Passport Application, MRP Fee for 10 YEARS Validity, Urgent (72-Pages): Fee Rs.20,200/-; Service Charges Rs.2500 (+ Applicable taxes); Total (excl. taxes) Rs.22,700/-.\nOverseas Passport Application, MRP Fee for 10 YEARS Validity, Normal (100-Pages): Fee Rs.13,500/-; Service Charges Rs.2500 (+ Applicable taxes); Total (excl. taxes) Rs.16,000/-.\nOverseas Passport Application, MRP Fee for 10 YEARS Validity, Urgent (100-Pages): Fee Rs.27,000/-; Service Charges Rs.2500 (+ Applicable taxes); Total (excl. taxes) Rs.29,500/-."
+    },
+    {
+      "heading": "Delivery charges",
+      "text": "NOTE: The above fees are exclusive of delivery charges. The table below shows delivery charges.\nDelivery Location Abroad: Delivery Charges Subject to Country of Delivery.\nDelivery Location Passport Office (including Foreign missions): Delivery Charges Free of Cost."
+    }
+  ]
+}

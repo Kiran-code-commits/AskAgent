@@ -1,0 +1,23 @@
+{
+  "id": "passport_07",
+  "service": "passport",
+  "title": "Online Passport Renewal: Required Documents",
+  "source_url": "https://onlinemrp.dgip.gov.pk/supp-docs",
+  "date": "2026-11-23",
+  "date_type": "collection_date",
+  "collected_on": "2026-11-23",
+  "sections": [
+    {
+      "heading": "Documents for online renewal (adults)",
+      "text": "Requirements for Processing of MRP through online service:\nThe following documents are required while applying for renewal of Machine Readable Passport through online passport service provided that his/ her current passport is expiring within a period of twelve (12) Months :\n- Color scanned copies of valid CNIC or NICOP or Smart CNIC or NICOP both sides\n- Color scanned copies of existing Passport (First two pages and one random page asked by system).\n- Color scanned copy of Valid Visa/ Aqama/ Residence Permit/ Asylum card/ Other Nationality Passport"
+    },
+    {
+      "heading": "For Minors (Less than 18 Years)",
+      "text": "The following documents are pre-requisite for issuance of passport to minors below 18 years:-\n- Color scanned copies of valid NICOP or Smart card (both sides) or Computerized B- Form or Family Registration Certificate\n- Color scanned copies of mother and father valid National ID Cards (both sides)\n- Guardianship certificate/ court decision in case of separation.\n- Color scanned copy of minor’s attestation form ( available in the download tab).\n- Color scanned copy of Death Certificate if mother or father has passed away.\nColor scanned copy of Valid Visa/ Aqama/ Residence Permit/ Asylum card/ Other Nationality Passport"
+    },
+    {
+      "heading": "Government Employees",
+      "text": "If the applicant is an employee of the Government of Pakistan , the following documents will be required:-\n- Color scanned copies of valid CNIC or NICOP or Smart CNIC or NICOP both sides\n- Applicant must provide No-Objection Certificate (NOC) in case he/ she is working as Government Officer/ Official, Armed forces Officers/ or employee of employee of Semi Government/ Autonomous Bodies/ Corporation. The NOC with be subject to confirmation/ verification by the department concerned.\n- Color scanned copies of existing Passport (First two pages and one random page asked by system).\n- Color scanned copy of Valid Visa/ Aqama/ Residence Permit/ Asylum card/ Other Nationality Passport."
+    }
+  ]
+}

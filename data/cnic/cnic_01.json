@@ -1,0 +1,31 @@
+{
+  "id": "cnic_01",
+  "service": "cnic",
+  "title": "Computerised National Identity Card (CNIC)",
+  "source_url": "https://www.nadra.gov.pk/identityDocument/cnic",
+  "date": "2026-11-23",
+  "date_type": "page_last_modified",
+  "collected_on": "2026-11-28",
+  "sections": [
+    {
+      "heading": "Computerised National Identity Card (CNIC)",
+      "text": "Computerised National Identity Card (CNIC) is an identity document issued by NADRA under Section 9 & 10 of NADRA Ordinance, 2000. This serves as official proof of a citizen’s identity, nationality and legal status within Pakistan."
+    },
+    {
+      "heading": "Types of CNIC",
+      "text": "NADRA currently issues different forms of CNICs including:\n- CNIC (Computerised National identity Card): Standard Teslin-based identity card issued to adult citizens.\n- Smart CNIC: An advanced card with a secure microchip, enhanced security features, and improved durability.\n- CNIC with QR-code: A newer version of CNIC containing a machine-readable QR-code to facilitate faster verification and authentication of the cardholder’s data."
+    },
+    {
+      "heading": "Eligibility",
+      "text": "CNIC is issued to all Pakistani Citizens in or out of Pakistan, who has attained the age of 18 years and has either not been previously registered with NADRA or is a holder of a Child Registration Certificate (CRC) / Juvenile Card."
+    },
+    {
+      "heading": "Requirements",
+      "text": "- Identity card number of parent(s) or blood relative(s) OR Biometric witness by an ID holder along with undertaking “B” (as per format) if applicant has no blood relative (for System Independent cases only)\n- Computerised Birth certificate (verified) of UC / Municipal Committee / Cantonment or Citizenship / Naturalization certificate\n- Biometric verification of Parent or Blood relative OR Attestation of CNICF as per Regulation 9 (a-h)"
+    },
+    {
+      "heading": "Process of applying through PakID App",
+      "text": "PakID is NADRA's official mobile application for identity registration and tracking.\n- Download the PakID mobile app\n- Create your account or sign in\n- Select \"New CNIC\"\n- Fill in your personal details\n- Upload required documents\n- Visit a NADRA Registration Centre (if required)\n- Track your application status in the app\nBiometric verification and photograph may require a visit to a NADRA Registration Centre."
+    }
+  ]
+}

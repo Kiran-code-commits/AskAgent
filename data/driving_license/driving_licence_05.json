@@ -1,0 +1,27 @@
+{
+  "id": "driving_licence_05",
+  "service": "driving_licence",
+  "title": "Punjab Duplicate Driving License Requirements, Rules, and Fee Structure",
+  "source_url": "https://dlims.punjab.gov.pk/#silent_features_section",
+  "date": "2026-11-23",
+  "date_type": "published",
+  "collected_on": "2026-11-27",
+  "sections": [
+    {
+      "heading": "1. OVERVIEW AND ELIGIBILITY FOR DUPLICATE LICENSE",
+      "text": "If a valid Pakistani driving license issued in Punjab is lost, stolen, misplaced, or damaged, the license holder can apply for a Duplicate Driving License through the Driving License Information Management System (DLIMS 2.0) portal (dlims.punjab.gov.pk), the Dastak mobile application, or a City Traffic Police Khidmat Markaz.\nA duplicate driving license retains the exact same validity period, license number, and vehicle category endorsements as the original lost or damaged license. If an applicant's original license is also expired and they apply for renewal without possessing the physical card, the prescribed duplicate fee is added to the renewal fee."
+    },
+    {
+      "heading": "2. NECESSARY DOCUMENTS AND 15-DAY REPORT RULE",
+      "text": "Applicants must prepare and submit the following mandatory documents when applying for a duplicate driving license:\n- Original Computerized National Identity Card (CNIC): Must be valid and unexpired (along with scanned front/back copies for online portal submission or a photocopy for in-person submission).\n- Police Diary Report (Roznamcha / Lost Report): An official diary report of the misplaced or lost driving license registered at the relevant police station. Crucially, the duplicate license application must be submitted within 15 days from the reported date on the police diary entry.\n- Medical Certificate: A standard medical certificate issued by an authorized medical practitioner.\n- Medical Fitness Certificate (Age 50+): An additional medical fitness certificate signed by an authorized doctor, required specifically for applicants who are 50 years of age or older."
+    },
+    {
+      "heading": "3. DUPLICATE LICENSE FEE STRUCTURE (PUNJAB)",
+      "text": "The following official fees (in Pakistani Rupees, Rs.) apply per vehicle category for issuing a Duplicate Driving License in Punjab, including the mandatory Rs. 480 courier fee for doorstep card delivery:\n- Duplicate driving license, Motorcycle (M/Cycle): duplicate fee Rs. 100; courier fee Rs. 480; total fee Rs. 580.\n- Duplicate driving license, Rickshaw: duplicate fee Rs. 100; courier fee Rs. 480; total fee Rs. 580.\n- Duplicate driving license, Tractor (Commercial): duplicate fee Rs. 100; courier fee Rs. 480; total fee Rs. 580.\n- Duplicate driving license, Car / Jeep: duplicate fee Rs. 150; courier fee Rs. 480; total fee Rs. 630.\n- Duplicate driving license, LTV (Light Transport Vehicle): duplicate fee Rs. 150; courier fee Rs. 480; total fee Rs. 630.\n- Duplicate driving license, Tractor (Agricultural): duplicate fee Rs. 200; courier fee Rs. 480; total fee Rs. 680.\n- Duplicate driving license, Agriculture: duplicate fee Rs. 200; courier fee Rs. 480; total fee Rs. 680.\n- Duplicate driving license, HTV (Heavy Transport Vehicle): duplicate fee Rs. 200; courier fee Rs. 480; total fee Rs. 680.\n- Duplicate driving license, Combined Vehicle Categories (M/Cycle + M/Car, M/Cycle + LTV, LTV + PSV, M/Cycle + LTV + Tractor Commercial, M/Cycle + PSV, HTV + PSV): duplicate fee Rs. 200; courier fee Rs. 480; total fee Rs. 680.\n- Duplicate driving license, Invalid Carriage: duplicate fee Free (Rs. 0); courier fee Rs. 480; total fee Rs. 480.\nImportant Fee Rule:\n- Multi-Category Rule: In any combination of vehicle categories on a single driving license, the duplicate fee of the highest-priced category applies rather than adding the fees together."
+    },
+    {
+      "heading": "4. HOW TO APPLY ONLINE VIA DLIMS 2.0",
+      "text": "1. Account Login: Log in to your citizen account on dlims.punjab.gov.pk or the Dastak app and select the \"Duplicate\" license option.\n2. Application & Upload: Enter your CNIC and existing license details, and upload your photograph, CNIC scans, medical certificate, and the police lost-report diary entry (within 15 days of issuance).\n3. PSID Generation & Payment: Generate your unique Payment Slip Identification (PSID) token and pay the exact fee via ePay Punjab (mobile banking, ATM, bank branch, JazzCash, or Easypaisa).\n4. Verification & Dispatch: Once verified and approved by the licensing authority, the duplicate card is printed and dispatched via courier to your registered address."
+    }
+  ]
+}

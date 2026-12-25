@@ -1,0 +1,15 @@
+{
+  "id": "cnic_07",
+  "service": "cnic",
+  "title": "Registration Policy (RP-6.0.2) - Receiving of Identity Document (Page 20) - NADRA",
+  "source_url": "https://www.nadra.gov.pk/assests/downloadsPdf/registration-policy-6-0-2-english.pdf",
+  "date": "2026-09-18",
+  "date_type": "published",
+  "collected_on": "2026-11-29",
+  "sections": [
+    {
+      "heading": "Receiving of Identity Document",
+      "text": "Applicant can be received by:\n1. Applicant (with / without token slip)\nOR\n2. Blood relative / Spouse with Physical (Original)\nOR\n3. Blood relative / Spouse with Physical (Copy)/Digital token slip and authority letter / Delivery Pin Code\nOR\n4. Non-blood relative with Physical (Original or Copy)/Digital token slip and authority letter /Delivery Pin Code\nOR\n5. Home delivery\nRemarks:\nI. CRC/FRC/Cancellation Certificates processed through Pak ID Mobile App will be made available in ID Vault of Mobile APP.\nII. Delivery Pin code will be entered while delivering card.\nIII. Authority letter will be retained in office record of DAU"
+    }
+  ]
+}

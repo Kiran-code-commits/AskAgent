@@ -1,0 +1,23 @@
+{
+  "id": "driving_licence_08",
+  "service": "driving_licence",
+  "title": "Punjab Traffic Offenses, Twelfth Schedule Penalties, and Overseas/Foreigner Driving License Rules",
+  "source_url": "https://dlims.punjab.gov.pk/",
+  "date": "2026-11-23",
+  "date_type": "published",
+  "collected_on": "2026-11-27",
+  "sections": [
+    {
+      "heading": "1. FOREIGN & OVERSEAS PAKISTANI LICENSE RULES IN PUNJAB",
+      "text": "In Punjab, Pakistan, overseas Pakistanis and foreign visitors are permitted to drive temporarily using a valid foreign driving license or an International Driving Permit (IDP), subject to provincial traffic regulations:\n- Temporary Driving Period:\nOverseas Pakistanis and short-term foreign visitors may drive in Pakistan for a limited duration (commonly up to 6 months for overseas Pakistanis using a valid foreign or international license) before they are required to obtain a local Pakistani driving license.\n- Obtaining a Local Punjab Driving License:\nForeign driving license holders can apply for a regular Pakistani driving license in Punjab after completing verification and passing the prescribed driving tests. Overseas Pakistanis can also apply for a learner permit or renew an existing Punjab regular driving license online via the DLIMS 2.0 portal or the Punjab Police Pakistan mobile application.\n- Equal Enforcement of Traffic Fines:\nThere is no special exemption from traffic fines for foreign nationals or overseas Pakistanis. Standard provincial traffic laws, Twelfth Schedule penalties, and e-challans apply equally to all road users."
+    },
+    {
+      "heading": "2. TRAFFIC TICKETS: MOVING VS. NON-MOVING VIOLATIONS",
+      "text": "Traffic tickets (challans) are official violation notices issued by traffic police officers or wardens whenever road users contravene traffic laws. A ticket specifies the nature of the offense, the fine amount owed, and instructions for digital payment.\nTraffic tickets fall into two primary categories:\n1. Moving Violations:\nTraffic offenses committed while a vehicle is in motion. The most frequent moving violation is overspeeding (exceeding the posted road or highway speed limit), along with signal jumping and wrong-way driving. Two-wheeler riders are statistically more prone to committing moving violations.\n2. Non-Moving Violations:\nTraffic offenses committed while a vehicle is stationary, such as unlawful parking or stopping in a designated no-parking zone. Four-wheeler drivers (particularly private car owners) are more prone to non-moving parking violations.\nPayment Rules, Late Escalation, and Lifter Surcharges:\n- No On-Spot Cash Collection by Challaning Officers: No challaning officer is authorized to collect traffic ticket fines in cash on the spot. All traffic fines must be deposited digitally via mobile banking applications, ATMs, or mobile wallets (such as JazzCash and Easypaisa).\n- Late Payment Escalation: Standard tickets carry a fixed fine if paid within the prescribed window; failing to pay on time can cause the penalty to increase up to double the original amount.\n- Traffic Police Lifter Surcharges: For vehicles unlawfully parked and towed or clamped by a traffic lifter squad, a traffic police lifter attendant affixes a notice to the vehicle, and the prescribed lifter surcharge must be settled to release the vehicle.\n- High Court Precedent Note: Under Lahore High Court Case No. W.P. No. 227807/2018, a minimum fine of Rs. 2,000 was enforced for one-way violations, driving without a license, and wrong parking."
+    },
+    {
+      "heading": "3. KEY TRAFFIC FINE AMOUNTS IN PUNJAB (TWELFTH SCHEDULE)",
+      "text": "Under the amended Twelfth Schedule of Punjab traffic laws, fine amounts are tiered by vehicle category and engine capacity:\n- Driving Without a Valid License:\n  - Motorcycle: PKR 2,000\n  - Three-Wheeler (Rickshaw): PKR 3,000\n  - Car / Jeep (under 2000cc): PKR 5,000\n  - Car / Jeep (over 2000cc): PKR 10,000\n  - Public Service / Transport Vehicles: PKR 15,000\n- Exceeding Speed Limit (Overspeeding):\n  - Motorcycle: PKR 2,000\n  - Three-Wheeler (Rickshaw): PKR 3,000\n  - Car / Jeep (under 2000cc): PKR 5,000\n  - Car / Jeep (over 2000cc) and Public Service / Transport Vehicles: PKR 20,000\n- Traffic Signal Violation:\n  - Motorcycle: PKR 2,000\n  - Three-Wheeler (Rickshaw): PKR 3,000\n  - Car / Jeep (under 2000cc): PKR 5,000\n  - Car / Jeep (over 2000cc): PKR 10,000\n  - Public Service / Transport Vehicles: PKR 15,000\n- Seatbelt, Mobile Phone Use, Wrong-Way Driving, or Wrong Parking:\n  - Motorcycles and Cars / Jeeps (under 2000cc): Typically PKR 2,000 to PKR 5,000\n  - Larger Cars (over 2000cc) and Public Service / Transport Vehicles: Typically PKR 10,000 to PKR 15,000"
+    }
+  ]
+}

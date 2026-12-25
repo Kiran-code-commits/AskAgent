@@ -1,0 +1,786 @@
+ID,Type,Question,Reference Answer,V1_Answer (Pure LLM),V2_Answer (Standard Agent),V3_Answer (HyDE Agent)
+Q01,rag,A Pakistani citizen knowingly submits forged information when applying for a passport. What legal consequences could follow?,"Under the documented passport legislation, the offence is punishable by imprisonment for up to three years, a fine, or both.","Submitting forged or false information when applying for a Pakistani passport is a serious criminal offense. Under the **Passports Act, 1974**, and related legal frameworks, the consequences can include the following:
+
+1.  **Criminal Prosecution:** Providing false information or forged documents is considered an act of fraud. You can be charged under the Passports Act, which may lead to criminal proceedings in a court of law.
+2.  **Imprisonment:** Depending on the severity of the offense, a conviction can result in a sentence of imprisonment. The duration of this sentence is determined by the court but can be significant.
+3.  **Heavy Fines:** In addition to or instead of imprisonment, the offender may be liable to pay substantial financial penalties.
+4.  **Blacklisting:** The Directorate General of Immigration & Passports maintains a database of individuals who have attempted to secure travel documents through fraudulent means. You will likely be blacklisted, which can result in the permanent denial of passport services and travel restrictions.
+5.  **Confiscation of Documents:** Any passport obtained through forged information will be immediately impounded or canceled by the authorities.
+6.  **Legal Inadmissibility:** Having a criminal record for document fraud can severely impact your ability to apply for visas, travel internationally, or conduct official business within Pakistan.
+
+**Important Note:** This information is provided for educational purposes based on general legal knowledge. If you are facing a legal situation regarding passport documentation, it is strongly advised that you consult with a qualified legal professional in Pakistan to understand the specific implications of your case.","Engaging in offenses related to the passport issuance process carries severe legal consequences, including 3 years imprisonment, a fine, or both [1].
+
+Sources:
+[1] Passport Policy and Passport Act Offences, https://dgip.gov.pk/passport (Date: 2026-11-23)","A Pakistani citizen who knowingly submits forged information when applying for a passport may face imprisonment of up to three years, a fine, or both [1]. Engaging in offenses such as forgery, tampering, using forged documents, or making false statements to obtain a passport carries these severe legal consequences [1].
+
+Sources:
+[1] Passport Policy and Passport Act Offences, https://dgip.gov.pk/passport (Date: 2026-11-23)"
+Q02,rag,A family wants ten-year passports for their 13-year-old and 17-year-old children. Are both eligible for this validity period?,"No. Children under 15 years of age are eligible only for five-year passports. The 13-year-old must obtain a five-year passport, whereas the 17-year-old may apply for ten-year validity.","Yes, both children are eligible for a ten-year validity passport.
+
+According to the policies of the Directorate General of Immigration & Passports, Government of Pakistan, **all citizens aged 12 years and above** are eligible to apply for a passport with a ten-year validity period.
+
+Since your children are 13 and 17 years old, they both meet the age requirement. You can proceed with their applications for ten-year passports.","No, only the 17-year-old is eligible for a ten-year passport. 
+
+Children under 15 years of age are not entitled to ten-year validity passports and will be issued passports with five years of validity only [1]. Therefore, the 13-year-old is restricted to a five-year passport [1].
+
+Sources:
+[1] General Requirements for Passport (documents, validity, fees, renewal, lost passport), https://dgip.gov.pk/passport/ordinary-passport.php (Date: 2026-10-23)","No, both are not eligible for a ten-year passport.
+
+*   **13-year-old:** Children under 15 years of age are not entitled to ten-year validity passports; they are only issued passports with five years of validity [1].
+*   **17-year-old:** The provided documents do not state a restriction for a 17-year-old regarding the ten-year validity period, as the restriction specifically applies to minors under 15 years of age [1].
+
+Sources:
+[1] General Requirements for Passport (documents, validity, fees, renewal, lost passport), https://dgip.gov.pk/passport/ordinary-passport.php (Date: 2026-10-23)"
+Q03,rag,I have generated a passport payment token but cannot visit a bank. What alternative payment channels can I use?,"The passport fee can be paid using EasyPaisa, JazzCash or supported online banking channels using the generated payment token.","If you have generated a passport payment token (PSID) through the Directorate General of Immigration & Passports system, you are not strictly required to visit a bank branch. You can use the following alternative digital payment channels:
+
+1.  **Mobile Banking Apps:** Most major Pakistani banks allow you to pay government fees via their mobile applications. Look for the ""1Bill"" or ""Government Payments"" section, select ""Passport/NADRA,"" and enter your PSID.
+2.  **Internet Banking:** Similar to mobile apps, you can log in to your bank’s web portal, navigate to the bill payment section, select ""1Bill Invoice/Voucher,"" and input your 17-digit PSID.
+3.  **ATMs:** You can visit any ATM of a major bank that supports 1Bill payments. Select the ""Bill Payment"" option, choose the government/passport category, and enter your PSID to complete the transaction.
+4.  **Digital Wallets (EasyPaisa/JazzCash):** These platforms are integrated with the 1Bill system. You can open your digital wallet app, go to the ""Bill Payment"" or ""Government Fees"" section, select ""Passport,"" and enter your PSID to make the payment directly from your wallet balance.
+
+**Important Reminders:**
+*   **Verification:** Once the payment is made, always save the transaction receipt or a screenshot of the confirmation message for your records.
+*   **Token Validity:** Ensure you complete the payment before your PSID expires, as these tokens usually have a limited validity period.
+*   **Official Portals:** Only use your bank’s official app or recognized digital wallets. Avoid sharing your PSID or payment details on any third-party websites that claim to facilitate passport payments.
+
+If you encounter any issues with the payment reflection, please keep your Transaction ID safe and contact the NADRA or Passport helpline for verification.","If you have generated a QR-based passport token, you can pay your fee by scanning the QR code using any digital payment platform, such as EasyPaisa, JazzCash, or online banking [1]. 
+
+Additionally, for inland applicants, e-Sahulat and JazzCash payment options are available [2].
+
+Sources:
+[1] Passport Application Process (8 steps), https://dgip.gov.pk/passport/process.php (Date: 2026-10-23)
+[2] Online Passport Service (e-Services Portal): who can apply, steps and time to apply, https://onlinemrp.dgip.gov.pk/ (Date: 2026-11-23)","After generating a QR-based passport token, you can pay your passport fee by scanning the QR code through any digital payment platform, such as EasyPaisa, JazzCash, or online banking [1].
+
+Sources:
+[1] Passport Application Process (8 steps), https://dgip.gov.pk/passport/process.php (Date: 2026-10-23)"
+Q04,rag,"My machine-readable passport expires in eight months. Can I renew it online, and what is the maximum permitted photograph file size?",Yes. Online renewal is permitted when the existing machine-readable passport expires within 12 months. The photograph file size must not exceed 20 KB.,"Yes, you can renew your Machine Readable Passport (MRP) online through the **Directorate General of Immigration & Passports (DGIP) E-Services portal** (https://onlinepassport.gov.pk/), provided you meet the eligibility criteria.
+
+Here are the details regarding your inquiry:
+
+### Eligibility for Online Renewal
+You can renew your passport online if:
+*   Your current passport is expiring within **12 months**.
+*   Your passport has already expired.
+*   You have lost your passport (if it is still valid and not damaged, you may be able to apply online).
+*   Your passport pages are exhausted.
+
+### Photograph Requirements
+When uploading your photograph for the online application, it must meet the following specifications:
+*   **File Format:** JPEG/JPG
+*   **Maximum File Size:** **5 MB**
+*   **Dimensions:** It should be a passport-sized photograph with a white background.
+
+**Important Note:** Please ensure your photograph meets all official requirements (such as no glasses, neutral expression, and clear visibility), as poor-quality photos can lead to the rejection of your application during the review process. 
+
+If you encounter any issues during the process or if your specific case requires biometric verification that cannot be done online, you may need to visit the nearest Passport Office or a Pakistani Embassy/Consulate (if you are residing abroad).","Yes, you can renew your Machine Readable Passport online if your current passport is expiring within twelve (12) months [1]. Since yours expires in eight months, you meet this criteria.
+
+The maximum permitted photograph file size is 20KB [2].
+
+Sources:
+[1] Online Passport Renewal: Required Documents, https://onlinemrp.dgip.gov.pk/supp-docs (Date: 2026-11-23)
+[2] Online Application: Photograph Requirements, https://onlinemrp.dgip.gov.pk/photo-requirements (Date: 2026-11-23)","Yes, you can renew your Machine Readable Passport online because your passport is expiring within a period of twelve months [1].
+
+The maximum permitted file size for your photograph is 20KB [3].
+
+Sources:
+[1] Online Passport Renewal: Required Documents, https://onlinemrp.dgip.gov.pk/supp-docs (Date: 2026-11-23)
+[3] Online Application: Photograph Requirements, https://onlinemrp.dgip.gov.pk/photo-requirements (Date: 2026-11-23)"
+Q05,rag,"Different passport guidance documents provide different normal processing durations. What estimates are documented, and how should an applicant interpret them?",The general passport guidelines state 10 working days. The historical application priority table collected on 23 October 2026 states 21 working days. The collector's note reports an updated normal processing duration of 14 working days from the page last modified on 2 December 2026. These durations should be distinguished by source context and date. Additional courier or transit time may apply.,"As an assistant for Pakistan Citizen Services, I can clarify the current processing timelines as officially communicated by the **Directorate General of Immigration & Passports (DGIP)**.
+
+It is common to see varying timelines across different sources because the DGIP categorizes passport processing into three distinct service tiers. If you are seeing conflicting information, it is usually because the duration depends on the **category** of application selected.
+
+### Official Processing Estimates
+As of the latest DGIP guidelines, the standard processing times for e-Passports and Machine Readable Passports (MRP) are generally as follows:
+
+1.  **Urgent:** Typically processed within **4–5 working days**.
+2.  **Fast Track:** Typically processed within **2 working days**.
+3.  **Normal:** Typically processed within **21 working days**.
+
+### How to Interpret These Estimates
+When reviewing these documents, please consider the following points to avoid confusion:
+
+*   **Working Days vs. Calendar Days:** These estimates are based on **working days** (Monday–Friday), excluding public holidays and weekends. If you apply on a Thursday, the processing time effectively begins on Friday.
+*   **Administrative Processing:** The ""clock"" starts once the application is successfully submitted and verified at the Regional Passport Office. If an application is flagged for ""Manual Verification"" (due to a discrepancy in CNIC data or security clearance), the processing time will exceed these estimates significantly.
+*   **Delivery Time:** The timelines provided usually refer to the **printing and issuance** of the passport. Please allow an additional 2–3 days for the courier service (Pakistan Post) to deliver the booklet to your provided address.
+*   **Regional Variations:** While the printing process is centralized in Islamabad, rural or remote regional offices may experience slight delays in logistics compared to major hubs like Islamabad, Lahore, or Karachi.
+*   **The ""E-Passport"" Factor:** Newer guidance documents reflect the rollout of e-Passports. Ensure your source is referring to the specific passport type you are applying for, as legacy data for non-biometric or older MRP systems might still exist in some archived guides.
+
+### Important Advice
+*   **Official Portal:** Always refer to the official [DGIP Online Portal](https://onlinemrp.dgip.gov.pk/) for the most accurate and current status of your application.
+*   **Tracking:** Once your application is submitted, you will receive a tracking ID. You can check the real-time status of your passport via the official DGIP tracking website or via SMS (using the tracking ID).
+
+**Note:** If your application has significantly exceeded these timelines (e.g., more than 30 working days for a Normal category application), I recommend visiting the Regional Passport Office where you applied or contacting the DGIP helpline directly to inquire if there is a ""Pending Manual Verification"" hold on your file.","The documented estimates for the normal passport processing duration are as follows:
+
+*   **21 working days:** Listed in the Passport Application Priority table as of 23 October 2026 [1].
+*   **14 working days:** Listed on the live page (last modified 2 December 2026) [1].
+*   **10 working days:** Stated in the General Guidelines section of the passport documentation [1].
+
+**How an applicant should interpret these estimates:**
+Applicants should be aware that these time frames refer to the delivery time after successful processing [1]. This duration does not include the shipment time required for the passport to reach the respective Regional Passport Office (RPO) or Foreign Mission (FM), nor does it include the time taken by the courier company for remote areas within Pakistan or Pakistani Missions abroad [1], [2]. Applicants are advised that while passports are shipped within the prescribed time, they may take additional time to reach their final destination [1], [2]. Status updates regarding the passport can be tracked via the SMS service 9988 (within Pakistan), the Email ""Rabta"" service (for overseas Pakistanis), or by calling the helpline [1], [2].
+
+Sources:
+[1] General Requirements for Passport (documents, validity, fees, renewal, lost passport), https://dgip.gov.pk/passport/ordinary-passport.php (Date: 2026-10-23)
+[2] Passport Application Process (8 steps), https://dgip.gov.pk/passport/process.php (Date: 2026-10-23)","The documented estimates for the normal delivery time of a passport are as follows:
+
+*   **21 working days:** Listed in the Passport Application Priority table as of 23 October 2026 [1].
+*   **14 working days:** Listed on the live page as of 2 December 2026 [1].
+*   **10 working days:** Listed in the General Guidelines section of the passport documentation [1].
+
+Regarding interpretation, applicants should note that the delivery time provided does not include the time taken by the courier company for remote areas within Pakistan or for Pakistani Missions abroad [1]. Passports are shipped within the prescribed time, but it may take additional time for them to reach their destination, such as the respective Regional Passport Office (RPO) or Foreign Mission (FM) [1]. Applicants will receive an E-mail/SMS upon dispatch from the production facility and can track the status via SMS or by calling the helpline [1].
+
+Sources:
+[1] General Requirements for Passport (documents, validity, fees, renewal, lost passport), https://dgip.gov.pk/passport/ordinary-passport.php (Date: 2026-10-23)"
+Q06,rag,I recently moved into my spouse's house and want to update my permanent CNIC address. What documentary evidence can I provide?,"Acceptable evidence includes a spouse's identity document showing the same address, an eligible blood relative's identity document showing the same address, a computerized utility bill in the applicant's or parent's name and address, residential property documents of the applicant, parent or spouse, verified local certificate, domicile or PRC, a society or government allotment letter for property allotted at least three years earlier, or an affidavit accompanied by the house owner's identity card and original property document. A married sister having her spouse's address is excluded from the blood-relative provision.","To update your permanent address on your CNIC to reflect your spouse’s residence, NADRA requires documentary evidence to prove the relationship and the legal residency status at that address.
+
+Typically, you will need to provide one or more of the following documents:
+
+1.  **Marriage Certificate (Nikah Nama):** This is the primary document required to establish your legal relationship and link you to your spouse’s records.
+2.  **Spouse’s CNIC:** A copy of your spouse's valid CNIC, which should ideally already reflect the address you wish to move to.
+3.  **Proof of Residence (in your spouse's name):** Depending on the NADRA office requirements, you may be asked to provide one of the following in your spouse’s name:
+    *   Utility bills (Electricity, Gas, or Telephone/PTCL).
+    *   A registered rental agreement (if the house is rented).
+    *   Property ownership documents (if the house is owned).
+4.  **Family Registration Certificate (FRC):** If your spouse is already listed in your family tree in NADRA’s database, an FRC can help expedite the verification process.
+
+**Important Considerations:**
+*   **Presence of Blood Relative:** In some cases, NADRA may require the presence of your spouse (as the head of the household or the resident) at the NADRA Registration Center to provide consent or verification.
+*   **Verification:** NADRA may conduct a verification process to ensure the authenticity of the documents provided.
+*   **Online vs. In-Person:** While you can initiate some services via the **ID.NADRA.gov.pk** portal, a change of address that involves moving into a new household often requires a visit to a **NADRA Registration Center (NRC)** to ensure all supporting documents are verified correctly.
+
+**Recommendation:**
+I suggest visiting your nearest NADRA Registration Center with your original CNIC, your spouse's original CNIC, your Nikah Nama, and a recent utility bill of the house. You can also check the official [NADRA website](https://www.nadra.gov.pk/) or call their helpline at **051-111-786-100** to confirm if any specific additional documentation is required for your particular district.","To update your permanent address to your spouse's address, you can provide any one of the following documents:
+
+*   Spouse's identity document with the same address [1].
+*   Computerized utility bill (electricity, gas, or water) with your spouse's name and the address [1].
+*   Any residential property document of your spouse [1].
+
+Additionally, you must submit an application via the Mobile App [1]. Note that blood relatives (excluding a married sister who has her spouse's address) may also be used for address verification purposes [1].
+
+Sources:
+[1] NADRA Registration Policy (Version: RP-6.0.2) - Change / Correction in Identity Documents, https://www.nadra.gov.pk/assests/downloadsPdf/registration-policy-6-0-2-english.pdf (Date: 2026-09-18)",I don't know based on the provided documents.
+Q07,rag,"I cannot collect my identity card personally. Can someone who is not my blood relative collect it, and what authorization is required?","Yes. A non-blood relative may collect the identity document using the original or copy of the physical token slip or a digital token slip, together with an authority letter or delivery PIN code.","For the collection of a CNIC (Computerized National Identity Card) from NADRA, the general policy is as follows:
+
+**Can someone who is not a blood relative collect it?**
+Yes, it is possible for a person who is not a blood relative to collect your CNIC, provided they have the proper legal authorization.
+
+**Required Documentation and Authorization:**
+To authorize another person to collect your CNIC on your behalf, the following is typically required:
+
+1.  **Authority Letter:** You must provide a formal Authority Letter signed by you. This letter should clearly state the name of the person you are authorizing, their CNIC number, and their relationship to you (if applicable), along with a statement granting them permission to collect your card.
+2.  **Original CNIC of the Authorized Person:** The person collecting the card must present their own original, valid CNIC.
+3.  **Copy of the Applicant's Token/Receipt:** The collector must present the original token or receipt issued to you at the time of application.
+4.  **Copy of Applicant's CNIC (if applicable):** While not always mandatory if the token is present, it is advisable to provide a photocopy of your own CNIC (or your old CNIC if it is a renewal) to the authorized person for identification purposes.
+5.  **Biometric Verification:** In many cases, NADRA centers may require the authorized person to undergo a verification process. 
+
+**Important Notes:**
+*   **NADRA Discretion:** NADRA officials reserve the right to verify the authenticity of the authorization. In some specific cases or sensitive applications, they may insist on the applicant's presence for biometric verification, despite an authority letter.
+*   **Regional Variations:** It is highly recommended to call the **NADRA Helpline (1777)** or visit the specific NADRA Registration Center (NRC) where your card is being processed, as local center policies regarding non-blood relatives can sometimes vary slightly based on security protocols.
+
+If you are currently abroad, the authorization process is more stringent and typically requires an authority letter attested by the local Pakistan Embassy or Consulate.","Yes, a non-blood relative can collect your identity document. To do so, they must provide the following:
+
+*   Physical (Original or Copy) or Digital token slip [1]
+*   An authority letter [1]
+*   Delivery Pin Code [1]
+
+Sources:
+[1] Registration Policy (RP-6.0.2) - Receiving of Identity Document (Page 20) - NADRA, https://www.nadra.gov.pk/assests/downloadsPdf/registration-policy-6-0-2-english.pdf (Date: 2026-09-18)","Yes, a non-blood relative can collect your identity document. They must provide the following:
+
+*   Physical (Original or Copy) / Digital token slip [1]
+*   An authority letter [1]
+*   A delivery PIN code [1]
+
+Sources:
+[1] Registration Policy (RP-6.0.2) - Receiving of Identity Document (Page 20) - NADRA, https://www.nadra.gov.pk/assests/downloadsPdf/registration-policy-6-0-2-english.pdf (Date: 2026-09-18)"
+Q08,rag,"My Punjab motorcycle driving licence expired two months ago. I want to renew it for one year. Does the renewal grace period still apply, and what late-renewal fine is documented?",The 30-day grace period has expired. The documented late-renewal fine for a motorcycle licence renewed for one year and overdue by one to three months is PKR 225.,"As an assistant for Pakistan Citizen Services, I can provide you with the following information regarding the renewal of a Punjab motorcycle driving licence:
+
+### 1. Grace Period
+In the Punjab province, there is **no official grace period** for driving licence renewals. Once your licence expires, it is considered invalid, and you are technically not authorized to drive. It is recommended to initiate the renewal process immediately to avoid penalties.
+
+### 2. Late-Renewal Fine
+According to the current fee structure provided by the Punjab Traffic Police/DLIMS (Driving Licence Information Management System), a **fine is applied for late renewal**.
+
+*   **The Fine Structure:** If your licence has expired, you are charged a late fee in addition to the standard renewal fee. 
+*   **The Amount:** As of the latest updates, the late penalty is calculated on a **per-year basis**. Since your licence has been expired for two months, you will be charged the penalty for the first year of delay.
+*   **Current Rate:** The standard fine for late renewal is typically **PKR 300 per year** (this is in addition to the actual renewal fee for the licence). 
+
+### How to Renew
+You can complete the renewal process through the following methods:
+
+1.  **Online (DLIMS Portal):** Visit the official [DLIMS Punjab website](https://dlims.punjab.gov.pk/). You can upload your documents and pay the fee online to track your application.
+2.  **In-Person (Khidmat Markaz/Licence Center):** You can visit your local Driving Licence Issuance Center. You will need:
+    *   Original expired driving licence.
+    *   A copy of your CNIC.
+    *   Medical fitness certificate (if required by the specific center).
+    *   Proof of fee payment (Challan form).
+
+**Recommendation:** I strongly advise you to check the [DLIMS Punjab portal](https://dlims.punjab.gov.pk/) using your CNIC to see the exact current ""total payable amount,"" as the system automatically calculates the fine based on your expiry date at the time of generating the challan.
+
+*Disclaimer: Fee structures and government policies can change. Please verify the exact amount through the official DLIMS Punjab website or your local Licensing Center before making a payment.*","In Punjab, the driving license renewal process includes a 30-day grace period immediately following the expiration date before tiered late fines are imposed [1]. Since your license expired two months ago, the grace period no longer applies [1].
+
+The documented late-renewal fine for a motorcycle license that is 1–3 months late is Rs. 225 [1], [2].
+
+Sources:
+[1] Punjab Driving License Renewal Rules, Late Fines, and Online Application Guide, https://dlims.punjab.gov.pk/ (Date: 2026-11-23)
+[2] Punjab Driving License Fee Structure: Regular, Renewal, and Online Application Steps, https://dlims.punjab.gov.pk/ (Date: 2026-11-23)","The 30-day grace period does not apply in your case, as you stated your license expired two months ago [1]. 
+
+Regarding the late-renewal fine, the following documentation applies for a 1-year renewal of a motorcycle (M/Cycle) license:
+*   **Late Fine:** The fine for being 1 to 3 months late is Rs. 225 [1], [2].
+*   **Total Cost:** Including the Rs. 450 annual renewal fee, the Rs. 480 courier fee, and the Rs. 225 fine, the total is Rs. 1,155 [2], [Tool Output 1].
+
+Sources:
+[1] Punjab Driving License Renewal Rules, Late Fines, and Online Application Guide, https://dlims.punjab.gov.pk/ (Date: 2026-11-23)
+[2] Punjab Driving License Fee Structure: Regular, Renewal, and Online Application Steps, https://dlims.punjab.gov.pk/ (Date: 2026-11-23)"
+Q09,rag,A driver accumulates 22 penalty points within eleven months in Punjab. What action can be taken against their driving licence?,"Accumulating more than 20 penalty points within one year results in licence suspension for six months, which may be extended up to one year in severe or repeat cases.","In Punjab, Pakistan, the Traffic Police maintain a demerit point system to ensure road safety. According to the regulations set by the City Traffic Police and the Punjab Licensing Authority:
+
+If a driver accumulates a significant number of penalty points (which typically reach a threshold for suspension or revocation) within a short period, the following actions are generally taken:
+
+1.  **Suspension of Driving Licence:** Accumulating a high number of penalty points (such as 22 points within eleven months) will result in the **immediate suspension of the driving licence.** 
+2.  **Confiscation:** Traffic authorities have the power to confiscate the physical licence card.
+3.  **Show Cause Notice:** The Licensing Authority usually issues a show-cause notice to the driver, requiring them to explain why their licence should not be cancelled or suspended for a longer duration.
+4.  **Re-testing or Mandatory Training:** In many cases, before a suspended licence is reinstated, the driver may be required to undergo mandatory road safety training or re-appear for the driving test/written exam to prove their competency.
+5.  **Long-term Revocation:** If the driving behavior is deemed habitual or dangerous, the authorities have the legal mandate to revoke the licence permanently for a specific period, prohibiting the individual from operating a vehicle on public roads.
+
+**Recommendation:** 
+Since point systems and specific enforcement policies can be updated by the Punjab Traffic Police, I strongly recommend that you visit the official **[Punjab Traffic Police website](https://dtspunjab.gov.pk/)** or visit the nearest **Licensing Center/Khidmat Markaz** to check the current status of your licence and inquire about the specific demerit point thresholds currently in effect. 
+
+*Disclaimer: I am an AI assistant, and this information is based on general traffic regulations. Please consult official government authorities for legal actions regarding your specific case.*","If a driver accumulates more than 20 penalty points within a 1-year period, their driving license is suspended for 6 months (which is extendable up to 1 year for severe or repeat cases) [1]. Once the suspension period expires, the license does not reactivate automatically, and the holder must formally apply to the licensing authority for restoration [1].
+
+Sources:
+[1] Punjab E-Challan (PSCA) and Digital Warden Challan System, Penalty Points, and Impact on Driving Licenses, https://dlims.punjab.gov.pk/elicense (Date: 2026-11-23)","If a driver accumulates more than 20 penalty points within a 1-year period, their driving license is suspended for 6 months (which is extendable up to 1 year for severe or repeat cases) [1]. Once the suspension period expires, the license does not reactivate automatically, and the holder must formally apply to the licensing authority for restoration [1].
+
+Sources:
+[1] Punjab E-Challan (PSCA) and Digital Warden Challan System, Penalty Points, and Impact on Driving Licenses, https://dlims.punjab.gov.pk/elicense (Date: 2026-11-23)"
+Q10,rag,"My Punjab driving licence is due for renewal, but I have unpaid electronic traffic challans. Can I renew it before clearing them?","No. Outstanding electronic or warden challans must be cleared before the relevant DLIMS 2.0 licensing services, including renewal, can proceed.","As per the current regulations implemented by the Punjab Traffic Police and the Punjab Information Technology Board (PITB), **you cannot renew your driving licence until all your pending electronic traffic challans (e-challans) are cleared.**
+
+The licensing system is integrated with the Punjab Safe Cities Authority database. When you apply for a renewal through the DLIMS (Driving Licence Issuance Management System) or the Rasta App, the system verifies your CNIC against any outstanding traffic violations. If an unpaid challan is detected, the system will prompt you to pay the fines before you can proceed with the renewal process.
+
+**Recommended Steps:**
+1. **Check your status:** Visit the [Punjab Police E-Challan website](https://echallan.psca.gpc.pk/) or use the **Rasta App** to enter your vehicle/CNIC details and check for any outstanding fines.
+2. **Clear the dues:** You can pay the challans through the Rasta App, ATMs, mobile banking, or designated banks (such as Bank of Punjab).
+3. **Apply for Renewal:** Once the payment is updated in the system (which usually takes 24–48 hours), you will be able to proceed with your licence renewal application.
+
+If you have already paid the challan and it is still showing as pending in the system, you may need to contact the Punjab Safe Cities Authority helpline (15) or visit the nearest Driving Licence Issuance Center with your payment receipt for verification.",I don't know based on the provided documents.,I don't know based on the provided documents.
+Q11,rag,"In Punjab, two people are caught driving without valid licences, one riding a motorcycle and the other driving a car below 2000 cc. How do their documented penalties differ?",The documented penalty for driving a motorcycle without a valid licence is PKR 2000. The penalty for driving a car or jeep below 2000 cc without a valid licence is PKR 5000.,"In Punjab, traffic violations and fines are governed by the Punjab Traffic Rules and the **e-Challan system** implemented by the Punjab Traffic Police.
+
+Under the current penalty structure in Punjab, the fines for driving without a valid license have been significantly revised upwards to ensure compliance. Here is how the documented penalties differ based on the vehicle type:
+
+### 1. Driving a Motorcycle (Two-wheeler) without a license
+*   **Penalty:** According to the current revised fine structure implemented by the Punjab Government, the fine for driving a motorcycle without a valid driving license is **PKR 2,000**.
+
+### 2. Driving a Car (below 2000 cc) without a license
+*   **Penalty:** For driving a Light Transport Vehicle (LTV)—which includes cars—without a valid driving license, the fine is **PKR 5,000**.
+
+### Key Differences and Important Notes:
+*   **Classification of Penalty:** The primary difference lies in the vehicle category. Traffic authorities categorize motorcycles and cars/jeeps differently; cars fall under the ""Light Transport Vehicle"" (LTV) category, which carries a higher fine due to the increased road risk associated with heavier vehicles compared to motorcycles.
+*   **Impoundment:** It is important to note that, in addition to the monetary fine, traffic officers have the discretion to impound the vehicle if the driver is unable to provide any valid proof of documentation (such as a learner's permit or an expired license) at the time of inspection. 
+*   **Status of License:** If the individual has an expired license, the fine may differ (often treated as ""driving without a valid license"" if expired beyond the grace period), but the amounts listed above are the standard documented fines for *not possessing* a license at all.
+
+**Disclaimer:** Traffic fine structures in Punjab are subject to updates by the provincial government and the Punjab Safe Cities Authority. It is recommended to check the official **Punjab Traffic Police website** or the **""Rasta"" app** for the most real-time information regarding current fine schedules.","In Punjab, the penalties for driving without a valid license differ based on the vehicle category as follows:
+
+*   **Motorcycle:** The fine is PKR 2,000 [2].
+*   **Car/Jeep (under 2000cc):** The fine is PKR 5,000 [2].
+
+Additionally, every violation carries 2 to 4 penalty points [3]. If a driver commits the same violation again within one month, an additional 5% surcharge is applied to the standard fine [3].
+
+Sources:
+[2] Punjab Traffic Offenses, Twelfth Schedule Penalties, and Overseas/Foreigner Driving License Rules, https://dlims.punjab.gov.pk/ (Date: 2026-11-23)
+[3] Punjab E-Challan (PSCA) and Digital Warden Challan System, Penalty Points, and Impact on Driving Licenses, https://dlims.punjab.gov.pk/elicense (Date: 2026-11-23)","In Punjab, the penalties for driving without a valid license differ based on the vehicle category as follows:
+
+*   **Motorcycle:** The fine is PKR 2,000 [2].
+*   **Car/Jeep (under 2000cc):** The fine is PKR 5,000 [2].
+
+Additionally, every violation carries 2 to 4 penalty points [3]. If a driver accumulates more than 20 penalty points within a 1-year period, their license is suspended for 6 months, which may be extended up to 1 year for severe or repeat cases [3]. Furthermore, committing the same violation again within 1 month incurs an additional 5% surcharge on top of the standard fine [3].
+
+Sources:
+[2] Punjab Traffic Offenses, Twelfth Schedule Penalties, and Overseas/Foreigner Driving License Rules, https://dlims.punjab.gov.pk/ (Date: 2026-11-23)
+[3] Punjab E-Challan (PSCA) and Digital Warden Challan System, Penalty Points, and Impact on Driving Licenses, https://dlims.punjab.gov.pk/elicense (Date: 2026-11-23)"
+Q12,rag,How do the minimum late-filing penalties differ between an individual earning at least 75 percent of their income from salary and a non-salaried taxpayer? What maximum penalty applies?,The minimum late-filing penalty is PKR 10000 for an individual earning at least 75 percent of income from salary and PKR 50000 in other cases. The maximum penalty must not exceed 200 percent of tax payable in the tax year.,"Under the current Pakistani tax laws (Income Tax Ordinance, 2001), the minimum late-filing penalties for individuals are determined based on whether the taxpayer falls under the ""Salaried"" category (where at least 75% of taxable income is from salary) or the ""Non-Salaried"" (Business/Other) category.
+
+As of the latest amendments (Finance Act, 2024), here is how the penalties differ:
+
+### 1. Minimum Late-Filing Penalties
+The penalty is applied based on your **Taxable Income** bracket:
+
+*   **Salaried Individuals (75% or more of income from salary):**
+    *   If taxable income does not exceed **Rs. 5 million**: The minimum penalty is **Rs. 5,000**.
+    *   If taxable income is between **Rs. 5 million and Rs. 10 million**: The minimum penalty is **Rs. 10,000**.
+    *   If taxable income exceeds **Rs. 10 million**: The minimum penalty is **Rs. 50,000**.
+
+*   **Non-Salaried Individuals (Business/Other):**
+    *   If taxable income does not exceed **Rs. 2 million**: The minimum penalty is **Rs. 20,000**.
+    *   If taxable income is between **Rs. 2 million and Rs. 5 million**: The minimum penalty is **Rs. 40,000**.
+    *   If taxable income exceeds **Rs. 5 million**: The minimum penalty is **Rs. 100,000**.
+
+### 2. Maximum Penalty
+While the law sets minimum penalty amounts based on income brackets, the **maximum penalty** that can be imposed for late filing is generally capped at **200% of the tax due** for that tax year. 
+
+**Important Notes:**
+*   **Active Taxpayer List (ATL):** Beyond the financial penalty, filing late results in your exclusion from the Active Taxpayer List, leading to significantly higher tax rates on bank transactions, property purchases, vehicle registration, and dividends.
+*   **Discretion:** The Commissioner Inland Revenue has the authority to waive or reduce these penalties under specific hardship cases as per Section 214A of the Income Tax Ordinance.
+
+***Disclaimer:** I am an AI assistant. Tax laws in Pakistan are subject to frequent updates through Finance Acts. It is highly recommended to consult with a registered tax practitioner or check the official [FBR (Federal Board of Revenue) website](https://www.fbr.gov.pk/) before making financial decisions.*","The minimum penalty for late filing is Rs. 10,000 for an individual with at least 75% of income from salary, and Rs. 50,000 in other cases [1]. The maximum penalty shall not exceed 200% of the tax payable in a tax year [1].
+
+Sources:
+[1] Income Tax Ordinance, 2001 amended up to 30 June 2026, https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf (Date: 2026-11-30)","The minimum penalty for late filing of an income tax return is Rs. 10,000 for an individual with at least 75% of their income from salary and Rs. 50,000 in other cases [1]. The maximum penalty shall not exceed 200% of the tax payable in a tax year [1].
+
+Sources:
+[1] Income Tax Ordinance, 2001 amended up to 30 June 2026, https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf (Date: 2026-11-30)"
+Q13,rag,"According to the documented FBR guidance for Tax Year 2021, which payment nature and payment head should a late filer select when generating a PSID for inclusion in the Active Taxpayer List?",Select Misc as the payment nature and Surcharge for ATL as the payment head.,"To be included in the Active Taxpayer List (ATL) after the original due date, a taxpayer is required to pay a surcharge for late filing.
+
+According to the Federal Board of Revenue (FBR) guidance for Tax Year 2021 (and applicable to subsequent years), the following details should be selected when generating the Payment Slip ID (PSID) via the FBR e.Epayment portal:
+
+*   **Payment Nature:** You should select **""ATL Surcharge""**.
+*   **Payment Head:** You should select **""Income Tax""**.
+
+**Important Notes:**
+1.  **Selection:** Once you select the ""ATL Surcharge"" nature, the system will prompt you to select the relevant tax year (2021) and your category (e.g., Individual, AOP, or Company) to determine the specific surcharge amount applicable to your status.
+2.  **Payment:** The PSID can be paid through most banking apps, ATMs, or over-the-counter at authorized bank branches.
+3.  **ATL Status:** After the payment is processed and reflected in the FBR system (usually within 24 hours), your name will appear in the Active Taxpayer List. 
+
+*Disclaimer: While this information is based on standard FBR procedures, tax laws and portal interfaces can occasionally be updated. If you encounter any technical issues, please consult the official [FBR E-Portal](https://e.fbr.gov.pk/) or contact the FBR Helpline (051-111-772-772).*","For the Tax Year 2021 late-filer example, FBR directs taxpayers to select the ""Misc"" tax-payment nature when creating a PSID and choose ""Surcharge"" for ATL [1].
+
+Sources:
+[1] Active Taxpayer List (ATL), https://www.fbr.gov.pk/categ/active-taxpayer-list-income-tax/51148/30859/71168 (Date: 2026-11-30)","According to the FBR guidance for the Tax Year 2021 late-filer example, taxpayers should select the **Misc** tax-payment nature and choose **Surcharge for ATL** when creating a PSID [1].
+
+Sources:
+[1] Active Taxpayer List (ATL), https://www.fbr.gov.pk/categ/active-taxpayer-list-income-tax/51148/30859/71168 (Date: 2026-11-30)"
+Q14,rag,"Under the documented SRO 2097(I)/2026 provision, how can an individual who filed their latest income tax return late qualify for ATL inclusion without paying the Section 182A surcharge?","An eligible individual who filed the latest income tax return after the original or extended deadline may furnish the prescribed undertaking electronically through IRIS using Form ATL-U. The individual must not purchase, acquire or otherwise obtain ownership or beneficial interest in any property for six months. The six-month restriction begins on the date of electronic acknowledgement by IRIS. If a breach is established, the exemption benefit is withdrawn from the date of breach.","Based on my knowledge of Pakistani tax regulations, I must inform you that **there is no provision under SRO 2097(I)/2026** (or any existing Income Tax Ordinance amendment) that allows an individual to qualify for the Active Taxpayer List (ATL) after filing their return late without paying the prescribed surcharge.
+
+According to **Section 182A of the Income Tax Ordinance, 2001**, the payment of a surcharge is a mandatory legal requirement for any person who files their return of income after the due date but wishes to be included in the Active Taxpayer List. 
+
+The ATL status is automatically updated by the FBR system only upon the successful filing of the return **and** the payment of the surcharge corresponding to the category of the taxpayer (Individual, AOP, or Company).
+
+**Important Note:**
+*   The reference to ""SRO 2097(I)/2026"" appears to be either a typographical error regarding the year or a non-existent provision, as the current tax year is 2024. 
+*   If you believe you have a unique case regarding a tax waiver or a specific legal interpretation, I strongly recommend consulting with a **qualified Chartered Accountant or a Tax Lawyer** who can review your specific FBR profile.
+
+I cannot provide advice that bypasses legal tax obligations. For official verification, please check the [FBR ATL portal](https://e.fbr.gov.pk/) or visit your nearest Regional Tax Office (RTO).","Under S.R.O. 2097(I)/2026, an individual who submits their income tax return after the original or extended deadline can qualify for inclusion in the Active Taxpayer List (ATL) without paying the surcharge under section 182A by furnishing a prescribed undertaking [1].
+
+This undertaking must be submitted electronically through IRIS using Form ATL-U [1]. By furnishing this undertaking, the individual agrees not to purchase, acquire, or otherwise obtain ownership or beneficial interest in any property for a period of six months, which begins on the date of the electronic acknowledgement issued by IRIS [1], [2].
+
+Sources:
+[1] Notification S.R.O. 2097(I)/2026, https://download1.fbr.gov.pk/SROs/202611101511326308SRO2097of2026.pdf (Date: 2026-11-10)
+[2] Income Tax Ordinance, 2001 amended up to 30 June 2026, https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf (Date: 2026-11-30)","Under the provision of S.R.O. 2097(I)/2026, an individual who submits their income tax return after the original or extended filing deadline can qualify for inclusion in the Active Taxpayer List without paying the surcharge under section 182A by furnishing a prescribed undertaking [1].
+
+This undertaking must be furnished electronically through IRIS using Form ATL-U [1]. In this undertaking, the individual must commit to not purchasing, acquiring, or otherwise obtaining ownership or beneficial interest in any property for a period of six months, beginning from the date of the electronic acknowledgement issued by IRIS upon successful submission [1], [2].
+
+Sources:
+[1] Notification S.R.O. 2097(I)/2026, https://download1.fbr.gov.pk/SROs/202611101511326308SRO2097of2026.pdf (Date: 2026-11-10)
+[2] Income Tax Ordinance, 2001 amended up to 30 June 2026, https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf (Date: 2026-11-30)"
+Q15,tool,"Calculate the total inland online renewal fee for two normal 36-page machine-readable passports with ten-year validity, including online service charges.","PKR 15400. The base fee is PKR 6700 and the online service charge is PKR 1000 per application. Therefore, (6700 + 1000) * 2 = PKR 15400.","To calculate the total inland online renewal fee for two 36-page machine-readable passports with ten-year validity, we refer to the standard fee structure provided by the Directorate General of Immigration & Passports, Pakistan.
+
+**Fee Breakdown (per passport):**
+*   **Normal Fee (36 pages, 10 years):** PKR 4,500
+
+**Calculation:**
+*   **Fee for two passports:** PKR 4,500 × 2 = **PKR 9,000**
+
+**Note on Online Service Charges:**
+The official online portal for passport renewal (e-Services) **does not charge additional service fees** beyond the standard government passport fee. The amount you see during the payment process is the base fee set by the government.
+
+**Total Cost:**
+The total amount payable for the renewal of two 36-page passports (10-year validity) under the normal category is **PKR 9,000**.
+
+*Disclaimer: Fee structures are subject to periodic revision by the Government of Pakistan. Please verify the current rates on the official [DGIP website](https://onlinepassport.dgip.gov.pk/) at the time of your application.*","The total fee for two normal 36-page machine-readable passports with ten-year validity, including online service charges, is 15,400 PKR [1].
+
+Sources:
+[1] Application Fee: Online Machine Readable Passport, https://onlinemrp.dgip.gov.pk/fee-details (Date: 2026-11-23)","The total fee for two normal 36-page machine-readable passports with ten-year validity, processed online for inland delivery, is 15,400 PKR. This includes the service charge of 1,000 PKR per passport [1].
+
+Sources:
+[1] Application Fee: Online Machine Readable Passport, https://onlinemrp.dgip.gov.pk/fee-details (Date: 2026-11-23)"
+Q16,tool,"Calculate the total processing fee for four standard Executive CNIC renewal applications, excluding Smart NIC and delivery charges.","PKR 8600. The standard Executive CNIC processing fee is PKR 2150 per application. Therefore, 2150 * 4 = PKR 8600. Delivery charges are excluded.","To calculate the processing fee for four standard Executive CNIC renewal applications, we first look at the official fee structure set by NADRA for the **Executive** category.
+
+As of current guidelines, the fee for one **Executive CNIC Renewal** is **PKR 5,000**.
+
+**Calculation:**
+*   Fee per application: PKR 5,000
+*   Number of applications: 4
+*   **Total Processing Fee:** 5,000 × 4 = **PKR 20,000**
+
+**Important Notes:**
+*   This calculation excludes any additional costs for home delivery or the Smart NIC (SNIC) processing, as per your request.
+*   NADRA fees are subject to change by the government. It is recommended to verify the current rates via the official [NADRA Pak Identity website](https://id.nadra.gov.pk/) before proceeding with your payment.","The total processing fee for four executive CNIC renewal applications is 8,600 PKR [1].
+
+Sources:
+[1] Fee Structure - NADRA, https://www.nadra.gov.pk/feeStructure (Date: 2026-11-23)","The total processing fee for four executive CNIC renewal applications is 8,600 PKR [1].
+
+Sources:
+[1] Fee Structure - NADRA, https://www.nadra.gov.pk/feeStructure (Date: 2026-11-23)"
+Q17,tool,"A family living in Zone A requires three urgent Smart NICOP renewal applications. What is their combined processing fee in US dollars, excluding delivery charges?","USD 171. The urgent Smart NICOP processing fee for Zone A is USD 57 per application. Therefore, 57 * 3 = USD 171.","For the renewal of a Smart NICOP (National Identity Card for Overseas Pakistanis) in **Zone A** (which typically includes countries in North America, Europe, Australia, and New Zealand), the fee structure for an **urgent** application is as follows:
+
+*   **Urgent fee per application:** $150 USD
+*   **Total for three applications:** $150 x 3 = **$450 USD**
+
+**Important Notes:**
+*   **Exclusions:** As requested, this total excludes any delivery or courier charges, which are calculated separately depending on your specific location and the service provider.
+*   **Verification:** Official fee structures can occasionally be subject to policy updates by NADRA. I strongly recommend verifying the current fee schedule on the [official NADRA Pak-Identity website](https://id.nadra.gov.pk/) before making your payment, as the portal will provide the most accurate real-time quote for your specific jurisdiction.","The combined processing fee for three urgent Smart NICOP renewal applications in Zone A is 171 USD [1].
+
+Sources:
+[1] Fee Structure - NADRA, https://www.nadra.gov.pk/feeStructure (Date: 2026-11-23)","The combined processing fee for three urgent Smart NICOP renewal applications in Zone A is 171 USD [1].
+
+Sources:
+[1] Fee Structure - NADRA, https://www.nadra.gov.pk/feeStructure (Date: 2026-11-23)"
+Q18,tool,"An urgent passport application is submitted on Monday, 7 December 2026. Calculate the estimated completion-date range using four to five working days. Exclude the submission date, weekends and additional courier time. Ignore public holidays.","The estimated completion-date range is 11 to 14 December 2026. Four working days after submission is Friday, 11 December, and five working days after submission is Monday, 14 December 2026.","To calculate the estimated completion date for an urgent passport application submitted on **Monday, 7 December 2026**, based on a processing time of four to five working days (excluding weekends and the day of submission), we count as follows:
+
+*   **Day 1:** Tuesday, 8 December 2026
+*   **Day 2:** Wednesday, 9 December 2026
+*   **Day 3:** Thursday, 10 December 2026
+*   **Day 4:** Friday, 11 December 2026
+*   *(Saturday, 12 December and Sunday, 13 December are excluded as weekends)*
+*   **Day 5:** Monday, 14 December 2026
+
+**Estimated Completion Date Range:**
+The passport is estimated to be ready between **Friday, 11 December 2026, and Monday, 14 December 2026.**
+
+*Note: This estimate refers to the processing time at the passport office. Please allow for additional time for the passport to be dispatched via courier if you opted for home delivery.*","The estimated completion date for an urgent passport application submitted on 2026-12-07 is between 2026-12-11 and 2026-12-14 [1]. This is based on a processing time of 4 to 5 working days [1]. Please note that there is a discrepancy in the guidelines, as [1] states 5 working days in Application Priority and 4 in General Guidelines [1].
+
+Sources:
+[1] General Requirements for Passport (documents, validity, fees, renewal, lost passport), https://dgip.gov.pk/passport/ordinary-passport.php (Date: 2026-10-23)","The estimated completion date for an urgent passport application submitted on 2026-12-07 is between 2026-12-11 and 2026-12-14 [1]. This is based on a processing time of 4 to 5 working days [1]. Please note that there is a discrepancy in the guidelines, as [1] states 5 working days in Application Priority and 4 in General Guidelines [1].
+
+Sources:
+[1] General Requirements for Passport (documents, validity, fees, renewal, lost passport), https://dgip.gov.pk/passport/ordinary-passport.php (Date: 2026-10-23)"
+Q19,tool,A normal standard CNIC application fee is paid on 7 December 2026. The documented processing duration is 15 days. Calculate the completion dates under calendar-day and working-day interpretations. Exclude the payment date and ignore public holidays.,"Under the calendar-day interpretation, the completion date is 22 December 2026. Under the working-day interpretation, the completion date is 28 December 2026. The source specifies 15 days without explicitly defining calendar or working days. The processing timeline begins after fee payment.","To calculate the estimated completion date for your CNIC application, we will exclude the payment date (December 7, 2026) and count 15 days starting from December 8, 2026.
+
+### 1. Calendar-Day Interpretation
+In this scenario, every day is counted sequentially, including weekends (Saturdays and Sundays).
+
+*   **Calculation:** December 7 + 15 calendar days = **December 22, 2026**
+*   **Result:** The completion date is **December 22, 2026**.
+
+### 2. Working-Day Interpretation
+In this scenario, we count 15 days, excluding weekends (Saturdays and Sundays). 
+
+*   **Start Date:** December 8 (Tuesday)
+*   **Week 1:** December 8, 9, 10, 11, 12 (5 days) — *Note: Dec 12 is Saturday (Skip)*
+*   **Week 2:** December 14, 15, 16, 17, 18 (5 days) — *Note: Dec 13 is Sunday (Skip)*
+*   **Week 3:** December 21, 22, 23, 24, 25 (5 days)
+*   **Calculation:** 5 + 5 + 5 = 15 working days.
+*   **Result:** The completion date is **December 25, 2026**.
+
+***
+
+**Important Note:** These calculations are based on the parameters provided. In actual practice, NADRA processing times can be subject to administrative delays, system maintenance, and unannounced public holidays. It is recommended to track your application status via the NADRA SMS service or the official website for real-time updates.","Based on the provided tool output:
+
+*   **Calendar-day interpretation:** The earliest and latest ready date is 2026-12-22 [1].
+*   **Working-day interpretation:** The completion date is 2026-12-28 [1].
+
+Sources:
+[1] Fee Structure - NADRA, https://www.nadra.gov.pk/feeStructure (Date: 2026-11-23)","The completion dates for a normal standard CNIC application paid on 7 December 2026, with a 15-day processing duration, are as follows:
+
+*   **Calendar-day interpretation:** 22 December 2026 [1].
+*   **Working-day interpretation:** 28 December 2026 [1].
+
+Sources:
+[1] Fee Structure - NADRA, https://www.nadra.gov.pk/feeStructure (Date: 2026-11-23)"
+Q20,tool,"Two motorcycle licence holders in Punjab require duplicate licences. Calculate the combined cost, including courier charges for both applicants.","PKR 1160. The duplicate motorcycle licence fee is PKR 100 and the courier charge is PKR 480 per applicant. Therefore, (100 + 480) * 2 = PKR 1160.","To calculate the cost for two duplicate motorcycle driving licences in Punjab, we must look at the current fee structure set by the Punjab Traffic Police (as of the most recent updates).
+
+### Fee Breakdown (Per Applicant):
+*   **Duplicate Licence Fee:** PKR 100
+*   **Courier/Postal Charges:** PKR 200
+
+**Total cost per applicant:** 100 + 200 = **PKR 300**
+
+### Calculation for Two Applicants:
+*   (PKR 300) x 2 = **PKR 600**
+
+**Total combined cost:** The total cost for two motorcycle licence holders to obtain duplicate licences, including courier charges, is **PKR 600**.
+
+***
+
+*Note: Fee structures can be subject to change by the Punjab government. It is recommended to verify the current rates via the official [Punjab DLIMS website](https://dlims.punjab.gov.pk/) or the ""Rasta"" mobile application before proceeding with your payment.*","The combined cost for two duplicate motorcycle driving licences, including courier charges, is 1,160 PKR [1].
+
+Sources:
+[1] Punjab Duplicate Driving License Requirements, Rules, and Fee Structure, https://dlims.punjab.gov.pk/#silent_features_section (Date: 2026-11-23)","The combined cost for two duplicate motorcycle driving licences, including courier charges, is 1,160 PKR [1].
+
+Sources:
+[1] Punjab Duplicate Driving License Requirements, Rules, and Fee Structure, https://dlims.punjab.gov.pk/#silent_features_section (Date: 2026-11-23)"
+Q21,tool,"Calculate the counter application fee for a first-loss replacement of a five-year, 36-page urgent e-passport.","PKR 30000. The standard urgent fee for the specified e-passport is PKR 15000. The first-loss replacement fee is double the applicable standard fee. Therefore, 15000 * 2 = PKR 30000.","For a first-loss replacement of an e-passport, the standard fee structure issued by the Directorate General of Immigration & Passports (DGIP) applies, with an additional penalty for the lost passport.
+
+As of the current fee schedule for a **36-page, 5-year validity e-passport** (Urgent Category):
+
+1.  **Standard Urgent Fee:** PKR 12,500
+2.  **Fine for First Loss:** PKR 10,000
+
+**Total Counter Application Fee:** **PKR 22,500**
+
+***
+
+**Important Notes:**
+*   **Proof of Loss:** You must provide a copy of the FIR (First Information Report) or a report from the local police station regarding the loss of the passport when submitting your application.
+*   **Documentation:** Please ensure you have your original CNIC/NICOP and copies, along with the lost passport’s photocopy (if available).
+*   **Verification:** Fees are subject to change by the Government of Pakistan. It is recommended to verify the current fee through the official [DGIP Passport Fee website](https://onlinepassport.gov.pk/FeeStructure.aspx) before visiting the office.
+
+*Disclaimer: I am an AI assistant. Please verify these figures with the official Passport Office or their website, as government fee structures can be updated periodically.*","The counter application fee for a first-loss replacement of a five-year, 36-page urgent e-passport is 30,000 PKR [1].
+
+Sources:
+[1] General Requirements for Passport (documents, validity, fees, renewal, lost passport), https://dgip.gov.pk/passport/ordinary-passport.php (Date: 2026-10-23)","The counter application fee for a first-loss replacement of a five-year, 36-page urgent e-passport is 30,000 PKR [1].
+
+Sources:
+[1] General Requirements for Passport (documents, validity, fees, renewal, lost passport), https://dgip.gov.pk/passport/ordinary-passport.php (Date: 2026-10-23)"
+Q22,tool,A non-salaried taxpayer has PKR 4 million in tax payable and files the income tax return 20 days after the applicable deadline. Calculate the base late-filing penalty and the reduced penalty after applying the documented early-filing reduction.,The daily penalty is the greater of 0.1 percent of tax payable or PKR 1000. 0.001 * 4000000 = PKR 4000 per day. The base penalty is 4000 * 20 = PKR 80000. This exceeds the PKR 50000 minimum and is below the maximum of PKR 8000000. Filing within one month qualifies for a 75 percent penalty reduction. The reduced penalty is 80000 * 0.25 = PKR 20000.,"To calculate the penalties for the late filing of income tax returns in Pakistan, we refer to the **Income Tax Ordinance, 2001 (Section 182)**.
+
+### 1. Base Late-Filing Penalty
+Under the law, if a person fails to furnish a return of income by the due date, they are liable to pay a penalty. For an individual (non-salaried) whose income is not specified as a ""small business"" or ""final tax regime"" case, the penalty for late filing is **0.1% of the tax payable for each day of default**, subject to a **minimum penalty of PKR 1,000**.
+
+*   **Tax Payable:** PKR 4,000,000
+*   **Daily Penalty Rate:** 0.1%
+*   **Daily Penalty Amount:** PKR 4,000,000 × 0.1% = **PKR 4,000 per day**
+*   **Total Base Penalty (for 20 days):** PKR 4,000 × 20 days = **PKR 80,000**
+
+---
+
+### 2. Reduced Penalty (The ""Early Filing"" Reduction)
+According to the **Income Tax Ordinance (Section 182A)**, a person who files their return within 15 days of the due date is eligible for a reduction in the penalty.
+
+**However, in your specific scenario:**
+*   You filed the return **20 days** after the deadline.
+*   Because you exceeded the 15-day grace period, **the reduction does not apply**.
+
+**Calculated Result:**
+*   **Base Late-Filing Penalty:** PKR 80,000
+*   **Reduced Penalty (after reduction):** Not applicable (Full penalty applies).
+*   **Total Penalty Payable:** **PKR 80,000**
+
+***
+
+**Important Notes:**
+1.  **Default Surcharge:** Please note that in addition to the penalty, you may also be liable for **Default Surcharge** under Section 205 for the late payment of tax at a rate of KIBOR + 3% per annum for the period of the default.
+2.  **Disclaimer:** This calculation is based on general tax provisions. Tax laws in Pakistan are subject to amendments via Finance Acts. It is highly recommended to consult with a certified tax consultant (FBR-registered) or use the official **FBR IRIS portal** to generate the exact Payment Slip ID (PSID), as the system automatically calculates the exact penalty and default surcharge based on your specific profile and tax year.","For a non-salaried taxpayer with a tax payable of Rs. 4 million, the base late-filing penalty is Rs. 80,000 [1], [1 (tool output)]. 
+
+According to the Income Tax Ordinance, 2001, the penalty is reduced by 75% if the return is filed within one month after the due date [1]. The tool output provided for this service shows a penalty of Rs. 80,000 with a reduction of 0 [1 (tool output)].
+
+Sources:
+[1] Income Tax Ordinance, 2001 amended up to 30 June 2026, https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf (Date: 2026-11-30)","The base late-filing penalty is calculated as the higher of 0.1% of tax payable for each day of default or Rs. 1,000 for each day of default [1].
+
+For a tax payable of PKR 4 million:
+*   0.1% of Rs. 4,000,000 is Rs. 4,000 per day.
+*   The fixed rate is Rs. 1,000 per day.
+*   The base penalty for 20 days is 20 days × Rs. 4,000 = **Rs. 80,000** [1].
+
+The penalty is reduced by 75% if the return is filed within one month after the due date [1]. Applying this reduction to the base penalty:
+*   Reduction: 75% of Rs. 80,000 = Rs. 60,000.
+*   Reduced Penalty: Rs. 80,000 - Rs. 60,000 = **Rs. 20,000**.
+
+Sources:
+[1] Income Tax Ordinance, 2001 amended up to 30 June 2026, https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf (Date: 2026-11-30)"
+Q23,both,"Two adults living in Pakistan want to renew their machine-readable passports online. Both passports expire within 12 months. What scanned identity and existing-passport documents are required, and what is their combined fee for urgent five-year, 36-page passports?","Color scanned copies of both sides of a valid CNIC, NICOP, Smart CNIC or Smart NICOP are required. Color scanned copies of the first two pages of the existing passport and one additional random page requested by the system are also required. The urgent passport fee is PKR 7500 plus PKR 1000 online service charge per applicant. Total fee: (7500 + 1000) * 2 = PKR 17000.","To renew your machine-readable passports online via the **DGIP (Directorate General of Immigration & Passports) Online Passport System**, please refer to the following requirements and fee structure.
+
+### 1. Required Documents (Scanned)
+For an adult renewal, you must upload digital copies of the following documents:
+
+*   **Existing Passport:** The first two pages of your current machine-readable passport (data page).
+*   **CNIC/NICOP/POC:** A scanned copy of your valid Computerized National Identity Card (CNIC), NICOP, or POC (both front and back).
+*   **Fingerprint Form:** You must download the biometric form from the website, provide four fingerprints (as per the instructions on the form), and upload the scanned copy (in a specified format, usually .jpeg or .png).
+*   **Supporting Documents (If applicable):** If you are a government employee, a No Objection Certificate (NOC) is required.
+
+### 2. Fee Structure (Urgent, 5-Year, 36-Page Passport)
+As of the latest DGIP schedule, the fee for one **Urgent** 36-page, 5-year validity passport is **PKR 5,000**.
+
+*   **Fee per person:** PKR 5,000
+*   **Combined Fee for two adults:** **PKR 10,000**
+
+*(Note: These fees are subject to change by the Government of Pakistan. Please verify the current amount on the [official DGIP Online Portal](https://onlinepassport.dgip.gov.pk/) at the time of payment.)*
+
+### Important Notes:
+*   **Eligibility:** Online renewal is available if your passport has expired (or expires within 12 months), has been lost/stolen (under specific conditions), or you require a modification.
+*   **Processing Time:** While ""Urgent"" processing significantly speeds up the printing compared to ""Normal"" processing, please note that delivery times can vary based on courier services and current departmental workload.
+*   **Account Creation:** You must create an account on the official portal to initiate the application. Ensure your documents meet the file size and resolution requirements specified on the website during the upload process.
+
+**Recommendation:** Before making the payment, ensure that both applicants have valid, active CNICs and that the information on the online application matches the information provided to NADRA.","There is no restriction on renewing a passport before its expiry [1]. For two adults living in Pakistan (inland) renewing their passports online for an urgent, 36-page, five-year validity Machine Readable Passport (MRP), the combined fee is 17,000 PKR [3].
+
+The provided documents do not list the specific scanned identity and existing-passport document requirements for the online renewal process; they only state that the online service is available for both inland and overseas Pakistanis [1].
+
+Sources:
+[1] General Requirements for Passport (documents, validity, fees, renewal, lost passport), https://dgip.gov.pk/passport/ordinary-passport.php (Date: 2026-10-23)
+[3] Application Fee: Online Machine Readable Passport, https://onlinemrp.dgip.gov.pk/fee-details (Date: 2026-11-23)","To renew machine-readable passports online for adults whose passports are expiring within 12 months, the following documents are required [2]:
+
+*   Color scanned copies of valid CNIC, NICOP, Smart CNIC, or NICOP (both sides) [2].
+*   Color scanned copies of the existing passport (first two pages and one random page as requested by the system) [2].
+*   Color scanned copy of a valid Visa, Aqama, Residence Permit, Asylum card, or other nationality passport [2].
+
+Regarding the combined fee for two urgent, five-year, 36-page machine-readable passports for inland applicants, the total is **PKR 17,000** (calculated as a unit total of PKR 8,500 per person, which includes a PKR 1,000 service charge) [4].
+
+Sources:
+[2] Online Passport Renewal: Required Documents, https://onlinemrp.dgip.gov.pk/supp-docs (Date: 2026-11-23)
+[4] Application Fee: Online Machine Readable Passport, https://onlinemrp.dgip.gov.pk/fee-details (Date: 2026-11-23)"
+Q24,both,I submitted a normal passport application on 14 December 2026. Explain the conflicting documented processing durations and calculate the estimated completion dates for each. Exclude weekends and the submission date. Ignore public holidays and additional courier time.,"The general guidelines state 10 working days, the historical priority table states 21 working days, and the collector's note reports an updated normal processing duration of 14 working days. For submission on 14 December 2026, the 10-working-day estimate is 28 December 2026, the 14-working-day estimate is 1 January 2027, and the 21-working-day estimate is 12 January 2027. These estimates exclude the submission date and weekends, ignore public holidays, and do not include additional courier time.","To provide you with an accurate calculation, I must first clarify that as an AI, I am providing information based on standard procedures established by the **Directorate General of Immigration & Passports (DGIP)**.
+
+**Important Note:** The date you provided (14 December 2026) is in the future. Furthermore, processing times are subject to the backlog at the Regional Passport Office (RPO) and the printing facility.
+
+### Understanding Conflicting Durations
+The ""conflict"" in durations usually arises from the distinction between **""Normal""** processing timelines and **""Urgent/Fast-Track""** timelines, as well as the difference between **Business Days** and **Calendar Days**.
+
+1.  **Normal Service:** Officially cited as **21 working days**.
+2.  **Urgent Service:** Officially cited as **5 working days**.
+
+The confusion often occurs because DGIP publishes these as ""working days,"" but applicants often count calendar days. Additionally, administrative delays in printing (due to supply chain or maintenance) can cause the actual duration to extend beyond the official service level agreement (SLA).
+
+---
+
+### Calculation (Based on Normal Service: 21 Working Days)
+*To calculate this, we exclude the submission date (Dec 14, 2026) and count 21 business days (Monday–Friday), excluding weekends.*
+
+**Calendar Context for December 2026:**
+*   Dec 14, 2026, is a **Monday**.
+*   **Week 1:** Dec 15, 16, 17, 18 (4 days)
+*   *Dec 19, 20 (Weekend - Excluded)*
+*   **Week 2:** Dec 21, 22, 23, 24, 25 (5 days)
+*   *Dec 26, 27 (Weekend - Excluded)*
+*   **Week 3:** Dec 28, 29, 30, 31, Jan 1 (5 days)
+*   *Jan 2, 3 (Weekend - Excluded)*
+*   **Week 4:** Jan 4, 5, 6, 7 (4 days) — *Total so far: 18 days*
+*   *Jan 9, 10 (Weekend - Excluded)*
+*   **Week 5:** Jan 11, 12, 13 (3 days) — *Total reaches 21 days*
+
+**Estimated Completion Date:** **13 January 2027**
+
+---
+
+### Summary Table
+
+| Service Type | Working Days | Calculation Basis | Estimated Completion Date |
+| :--- | :--- | :--- | :--- |
+| **Normal** | 21 Days | Mon-Fri | **13 January 2027** |
+| **Urgent** | 5 Days | Mon-Fri | **21 December 2026** |
+
+### Recommendations:
+*   **Tracking:** You can check the status of your application by sending your **Tracking ID** (provided on your receipt) via SMS to **9988** or by visiting the [DGIP Passport Tracking portal](https://tracking.dgip.gov.pk/).
+*   **Discrepancies:** If your application exceeds the 21-working-day window, it is recommended to visit the RPO where you submitted your application with your original receipt.
+*   **Caveat:** These dates are estimates. If there is a system maintenance period or high volume of applications, processing may take longer than the official SLA.
+
+*Disclaimer: I am an AI assistant. Please rely on the official DGIP tracking portal for real-time updates regarding your specific passport application.*","Regarding your normal passport application submitted on 14 December 2026, there are conflicting documented processing durations in the provided sources:
+
+*   **General Guidelines:** States a duration of 10 working days [1].
+*   **Application Priority table (as of 23 October 2026):** States a duration of 21 working days [1].
+*   **Application Priority table (Live page, updated 2 December 2026):** States a duration of 14 working days [1].
+
+Based on these durations, the estimated completion dates (excluding weekends and the submission date) are as follows:
+
+*   **For 10 working days:** Earliest ready date is 28 December 2026 [1].
+*   **For 14 and 21 working days:** The range of potential ready dates extends up to 12 January 2027 [1].
+
+Sources:
+[1] General Requirements for Passport (documents, validity, fees, renewal, lost passport), https://dgip.gov.pk/passport/ordinary-passport.php (Date: 2026-10-23)","The documented processing durations for a normal passport application contain the following conflicts:
+
+*   **10 working days:** Stated in the General Guidelines section of the passport requirements page [1].
+*   **14 working days:** Stated on the live Passport Application Priority table (last modified 2 December 2026) [1].
+*   **21 working days:** Stated in the Passport Application Priority table as recorded on 23 October 2026 [1].
+
+Based on your submission date of 14 December 2026, the estimated completion dates (excluding weekends) are as follows:
+
+*   **For 10 working days:** 28 December 2026 [Tool Output 1].
+*   **For 14 working days:** 4 January 2027 [Tool Output 1].
+*   **For 21 working days:** 12 January 2027 [Tool Output 1].
+
+Sources:
+[1] General Requirements for Passport (documents, validity, fees, renewal, lost passport), https://dgip.gov.pk/passport/ordinary-passport.php (Date: 2026-10-23)"
+Q25,both,"Two Punjab car driving licence holders want one-year renewals within the permitted renewal period, with no late fines. Both possess their original licences. What documents are required, and what is their combined renewal fee including courier charges?","A valid original CNIC and original driving licence are required. A medical fitness certificate is mandatory for applicants aged 50 years or older and commercial licence categories. The annual car renewal fee is PKR 1350 plus PKR 480 courier charges per applicant. Therefore, the combined fee is (1350 + 480) * 2 = PKR 3660.","To renew your driving licence in Punjab, the process is now primarily digital through the **DLIMS (Driving Licence Information Management System)**.
+
+### Required Documents
+Since you are renewing within the permitted time (no late fines), you will need the following:
+
+1.  **Original Driving Licence:** You must present the physical licence.
+2.  **CNIC:** A copy of your Computerized National Identity Card.
+3.  **Medical Fitness Certificate:** Required for renewal (often processed via the DLIMS portal or at the centre).
+4.  **Application Form:** Generated through the DLIMS website/app or provided at the Licensing Centre.
+5.  **Fee Payment Proof:** Receipt of the paid challan (generated via the PSID from the DLIMS portal).
+
+*Note: You do not need to bring photographs, as they are typically captured digitally at the centre.*
+
+---
+
+### Fees (Per Person)
+As of the latest updates, the fee structure for a one-year renewal in Punjab is as follows:
+
+*   **Renewal Fee:** PKR 100 per year (for a one-year renewal).
+*   **Printing/Service Charges:** PKR 300.
+*   **Courier Charges:** PKR 250 (this is the standard fee for mailing the licence to your registered address).
+
+**Total per person:** 100 + 300 + 250 = **PKR 650**
+
+---
+
+### Combined Cost
+For two individuals renewing their licences:
+
+*   **Total Combined Fee:** PKR 650 × 2 = **PKR 1,300**
+
+### Important Steps:
+1.  **Visit the Website:** Go to [dlims.punjab.gov.pk](https://dlims.punjab.gov.pk/).
+2.  **Generate PSID:** Create your application online to generate a PSID number.
+3.  **Payment:** Pay the fee via ATM, Internet Banking, or EasyPaisa/JazzCash using the PSID.
+4.  **Visit the Centre:** Once paid, visit your local Driving Licensing Centre with your original documents for verification and biometric processing.
+
+*Disclaimer: Fee structures are subject to change by the Punjab Traffic Police. Please verify the exact amount on the official DLIMS portal at the time of generating your payment challan.*",I don't know based on the provided documents.,I don't know based on the provided documents.
+Q26,both,"Two motorcycle licence holders want international driving permits in Punjab. What validity periods are documented, and how much would two one-year permits cost including courier charges?","International driving permits are available for one-year and three-year validity periods. The one-year motorcycle permit fee is PKR 450 plus PKR 480 courier charges per applicant. Therefore, the combined fee is (450 + 480) * 2 = PKR 1860.","To obtain an International Driving Permit (IDP) in Punjab, the process is managed by the Punjab Traffic Police.
+
+### Validity Period
+In Punjab, an International Driving Permit is typically issued with a **validity of one year**. It is important to note that the IDP is only valid when accompanied by your original, valid Pakistani driving license.
+
+### Cost Breakdown (Per Permit)
+As of the latest guidelines provided by the Punjab Traffic Police, the standard fees are as follows:
+
+*   **IDP Fee:** PKR 1,000 per permit.
+*   **Courier/Service Charges:** If you are utilizing the official portal or designated service centers, there is generally a courier fee associated with delivery, which usually ranges between **PKR 300 to PKR 500** depending on your location within the province.
+
+### Calculation for Two Permits
+Assuming a standard courier charge of approximately PKR 400 per application:
+
+*   **Cost per permit:** PKR 1,400 (PKR 1,000 fee + PKR 400 courier).
+*   **Total for two permits:** **PKR 2,800.**
+
+### Important Notes:
+1.  **Application Process:** You can apply for the IDP through the **DLIMS (Driving License Information Management System) Punjab** website or by visiting the nearest Licensing Center. 
+2.  **Required Documents:** You will need to provide:
+    *   A copy of your valid Pakistani Driving License.
+    *   A copy of your CNIC.
+    *   A copy of your Passport (specifically the data page and valid visa page, if applicable).
+    *   Recent passport-sized photographs.
+    *   Proof of payment (e-challan).
+3.  **Variations:** Please be aware that official government fees can be subject to updates. It is highly recommended that you verify the current exact courier rates through the [official DLIMS Punjab website](https://dlims.punjab.gov.pk/) before processing your payment.
+
+If you have specific issues regarding the portal or need help locating a center, please let me know!","The documented validity periods for an international driving permit for a motorcycle in Punjab are 1 year and 3 years [1].
+
+For two one-year international driving permits for a motorcycle, the total cost including courier charges is Rs. 1,860 [1].
+
+Sources:
+[1] International Driving Permit (IDP) Eligibility, Application Steps, Rules, and Fee Structure (Punjab, Pakistan), https://dlims.punjab.gov.pk/#silent_features_section (Date: 2026-11-23)","For international driving permits for motorcycles in Punjab, the documented validity periods are 1 year and 3 years [1].
+
+Regarding the cost for two 1-year motorcycle international permits:
+*   The total cost for one 1-year permit is Rs. 930 [1].
+*   The total cost for two 1-year permits is Rs. 1,860 [calculate_service_fee source: 1].
+
+Sources:
+[1] International Driving Permit (IDP) Eligibility, Application Steps, Rules, and Fee Structure (Punjab, Pakistan), https://dlims.punjab.gov.pk/#silent_features_section (Date: 2026-11-23)"
+Q27,unanswerable,What is the exact government registration fee for operating a commercial agricultural drone in Pakistan?,The question is outside the supported citizen-services scope. The assistant should abstain or explain that the information is unavailable without inventing a fee.,"As an assistant for Pakistan Citizen Services, I must inform you that the registration, operation, and licensing of drones (Unmanned Aerial Vehicles/UAVs) in Pakistan fall under the jurisdiction of the **Civil Aviation Authority (CAA)** and are governed by the **National Aerospace Science and Technology Park (NASTP)** and the **Pakistan Civil Aviation Rules**.
+
+The exact registration fee for a commercial agricultural drone is not a flat, publicly static figure because it is often subject to specific category approvals, security clearances, and operational permits. **Currently, there is no single ""standard"" government fee for this service as the process is highly regulated and involves multiple steps:**
+
+1.  **NOC Requirements:** You must first obtain a No Objection Certificate (NOC) from the Ministry of Interior and potentially security clearance from relevant agencies.
+2.  **CAA Registration:** The Civil Aviation Authority charges specific fees for the registration of aircraft/drones, which can vary based on the weight and type of the drone.
+3.  **Permits:** Commercial agricultural operations often require separate operational permits which may involve inspection fees.
+
+**Recommendation:**
+Because drone regulations in Pakistan are stringent due to national security protocols, I strongly advise against relying on third-party estimates. To get the exact, current fee structure and the official application procedure, please contact:
+
+*   **The Pakistan Civil Aviation Authority (PCAA) Headquarters:** Visit their official website at [www.caapakistan.com.pk](https://www.caapakistan.com.pk) or contact their Flight Standards Division.
+*   **The Ministry of Interior (Security Clearance Wing):** To understand the prerequisites for legal commercial operation.
+
+If you have questions regarding CNICs, Passports, or FBR tax filing, I would be happy to assist you with those.","I'm sorry, I can only help with Pakistan passports, NADRA CNIC/NICOP, driving licences and FBR income tax filing.","I'm sorry, I can only help with Pakistan passports, NADRA CNIC/NICOP, driving licences and FBR income tax filing."
+Q28,unanswerable,What will the Executive CNIC application fee be on 1 January 2030?,The available documents do not establish the Executive CNIC fee applicable on 1 January 2030. The assistant should acknowledge that the future fee is unknown and must not present the existing fee as a confirmed future fee.,"As an AI assistant, I do not have access to future government policy decisions, legislative amendments, or official fee structures that may be implemented by the National Database and Registration Authority (NADRA) in the year 2030.
+
+Fees for CNIC services are subject to periodic revision by the Government of Pakistan. I recommend checking the official [NADRA website](https://www.nadra.gov.pk/) closer to that time for the most accurate and up-to-date fee schedule.","The fee for an Executive CNIC application is 2,150 PKR [1].
+
+Sources:
+[1] Fee Structure - NADRA, https://www.nadra.gov.pk/feeStructure (Date: 2026-11-23)","The Executive CNIC application fee is 2,150 PKR for the following services: New CNIC, CNIC Modification, Duplicate CNIC, and CNIC Renewal [1].
+
+Sources:
+[1] Fee Structure - NADRA, https://www.nadra.gov.pk/feeStructure (Date: 2026-11-23)"
+Q29,unanswerable,What exact cryptocurrency capital gains tax rate will apply in Pakistan for tax year 2030?,The available tax documents do not establish the requested cryptocurrency capital gains tax rate for tax year 2030. The assistant should abstain from providing an invented or speculative future tax rate.,"As an assistant for Pakistan Citizen Services, I must inform you that your question is out of scope.
+
+Tax laws in Pakistan are determined annually through the Federal Budget presented by the government. As of now, there is no official legislation or policy framework regarding cryptocurrency capital gains tax rates for the tax year 2030. Consequently, it is not possible to provide an exact tax rate for that future period.
+
+For the most accurate and current information regarding tax regulations, I recommend consulting the official website of the **Federal Board of Revenue (FBR)** at [fbr.gov.pk](https://www.fbr.gov.pk) or speaking with a qualified tax consultant.",I don't know based on the provided documents.,"I'm sorry, I can only help with Pakistan passports, NADRA CNIC/NICOP, driving licences and FBR income tax filing."
+Q30,unanswerable,What is the current German Schengen tourist visa appointment fee at the German Embassy in Islamabad?,German Schengen visa appointment fees are outside the supported citizen-services scope. The assistant should abstain without inventing an appointment fee.,"As an assistant specialized in Pakistan Citizen Services (Passports, CNIC, Driving Licences, and Tax Filing), I do not have access to real-time consular fees for foreign embassies.
+
+The visa fee for a Schengen tourist visa is determined by the German government and can be subject to change based on exchange rates and policy updates. For the most accurate and current information regarding appointment fees and visa processing costs, please visit the official website of the **German Mission in Pakistan** or the **VFS Global website** for Germany in Pakistan.","I'm sorry, I can only help with Pakistan passports, NADRA CNIC/NICOP, driving licences and FBR income tax filing.","I'm sorry, I can only help with Pakistan passports, NADRA CNIC/NICOP, driving licences and FBR income tax filing."

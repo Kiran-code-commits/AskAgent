@@ -1,0 +1,31 @@
+{
+  "id": "passport_02",
+  "service": "passport",
+  "title": "Passport Types",
+  "source_url": "https://dgip.gov.pk/passport/types.php",
+  "date": "2026-10-23",
+  "date_type": "page_last_modified",
+  "collected_on": "2026-11-23",
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "The Passport Act 1974 , Passport Rules 2021 & SRO No. 1139(1)/2023/Passport Amendment Rules, 2021 regulate the issuance of passports. Passports are issued in following types: Ordinary Passport Official Passport Diplomatic Passport Emergency Travel Document"
+    },
+    {
+      "heading": "1. Ordinary Passport",
+      "text": "Ordinary Passport is issued to all Citizens of Pakistan for travel abroad, subject to completion of all codal formalities."
+    },
+    {
+      "heading": "2. Official Passport",
+      "text": "Official Passport is issued in pursuance of Schedule-III of Passport Rules 2021 & SRO No. 1139(1)/2023/Passport Amendment Rules, 2021 ."
+    },
+    {
+      "heading": "3. Diplomatic Passport",
+      "text": "The Diplomatic Passport is issued to dignitaries of the State and Diplomats in pursuance of Schedule-IV of Passport Rules 2021 & SRO No. 1139(1)/2023/Passport Amendment Rules, 2021 ."
+    },
+    {
+      "heading": "4. Emergency Travel Document",
+      "text": "Emergency Travel Document (ETD) is issued to Pakistanis abroad in case of emergency, in order to travel back to Pakistan one time. For more information see SOP of Emergency Travel Document (ETD)."
+    }
+  ]
+}

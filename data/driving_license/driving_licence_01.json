@@ -1,0 +1,27 @@
+{
+  "id": "driving_licence_01",
+  "service": "driving_licence",
+  "title": "DLIMS 2.0 Overview and Punjab Learner Driving Permit Guide",
+  "source_url": "https://dlims.punjab.gov.pk/",
+  "date": "2026-11-23",
+  "date_type": "published",
+  "collected_on": "2026-11-27",
+  "sections": [
+    {
+      "heading": "1. OVERVIEW OF DLIMS 2.0 AND DASTAK INTEGRATION",
+      "text": "The Driving License Information Management System (DLIMS 2.0) is an official digital platform operated by the Government of the Punjab and powered by the Punjab Information Technology Board (PITB). DLIMS is fully integrated into \"Dastak - One Window for All Government Services,\" providing citizens with streamlined online access and doorstep delivery for government services.\nThrough the DLIMS web portal and the Dastak mobile application (available on Google Play and the Apple App Store), citizens can apply for and manage three primary license categories:\n- Learner License (Learner Permit)\n- Regular Driving License\n- International Driving Permit\nKey Features of Dastak-Powered Processing:\n1. Effortless Online Application: Citizens can submit applications from home without standing in long queues or handling manual paperwork.\n2. Real-Time Application Tracking: Applicants receive a personalized dashboard to monitor the live status of their form submission, verification, and license issuance.\n3. Secure Digital Payments via ePay: Fees are paid securely through the ePay Punjab system using a unique Payment Slip Identification (PSID) token generated upon form submission.\n4. Digital Verification and e-License: Users can verify existing licenses and download an official electronic license (e-License) directly from the portal."
+    },
+    {
+      "heading": "2. LEARNER PERMIT ELIGIBILITY AND AGE CRITERIA",
+      "text": "According to Traffic Police Punjab regulations, learner permits are issued on a daily basis and remain valid for a period of 6 months from the date of issuance. Applicants are advised to obtain a Highway Code Book of traffic rules and regulations when applying for their learner permit.\nMinimum Age Requirements by Vehicle Category:\n- Motorcycle / Motorcar: 18 Years\n- LTV (Light Transport Vehicle), Rickshaw, Tractor Commercial: 21 Years\n- HTV (Heavy Transport Vehicle): 22 Years"
+    },
+    {
+      "heading": "3. REQUIRED DOCUMENTS AND FEE DETAILS",
+      "text": "Depending on whether an applicant applies online via DLIMS 2.0 or visits a physical Learner Permit Office, the following documents and fees are required:\nA. Online Application Requirements (DLIMS 2.0 Portal):\n- A clear, recent passport-style photograph of the applicant's face.\n- Scanned copy or clear photograph of the front side of the applicant's original Computerized National Identity Card (CNIC).\n- Scanned copy or clear photograph of the back side of the applicant's original CNIC.\n- A Medical Certificate signed by an authorized government doctor (mandatory if the applicant is above 50 years of age).\nB. In-Person / Physical Office Requirements (Traffic Police Punjab):\n- Original CNIC along with a photocopy of the CNIC.\n- Learner permit, in-person / physical office application (Traffic Police Punjab), per vehicle category: fee ticket of Rs. 60 issued by the General Post Office or the Learners Permit Office.\n- A Medical Certificate issued by an authorized medical practitioner."
+    },
+    {
+      "heading": "4. STEP-BY-STEP ONLINE APPLICATION PROCESS",
+      "text": "To obtain a Learner License online through the DLIMS 2.0 portal, follow these five steps:\nStep 1: Create Account and Login\nRegister a new citizen account on dlims.punjab.gov.pk or log in using existing credentials.\nStep 2: Fill Application Form\nComplete the online learner permit application form accurately with personal details, CNIC number, and desired vehicle category, and upload the required documents.\nStep 3: Generate PSID\nUpon submitting the form, the system generates a unique Payment Slip Identification (PSID) number for fee processing.\nStep 4: Payment Confirmation\nPay the prescribed fee using the PSID via ePay Punjab (online banking, ATM, mobile wallet, or bank branch). Once processed, you will receive an official payment confirmation.\nStep 5: Print Learner Permit\nAfter payment verification, download and print a physical copy of your learner's permit directly from your DLIMS dashboard before driving on public roads."
+    }
+  ]
+}

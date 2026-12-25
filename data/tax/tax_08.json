@@ -1,0 +1,23 @@
+{
+  "id": "tax_08",
+  "service": "tax",
+  "title": "User Guide for Wealth Statement",
+  "source_url": "https://e.fbr.gov.pk/SOP/IRIS/Iris_UGD_WLS_Urdu.pdf",
+  "date": "2015-09-01",
+  "date_type": "published",
+  "collected_on": "2026-11-30",
+  "sections": [
+    {
+      "heading": "Starting the wealth statement",
+      "text": "The guide describes form 116 (2), Statement of Assets / Liabilities filed voluntarily. Select the relevant tax year and period. The statement is saved as a draft for completion before submission."
+    },
+    {
+      "heading": "Entering personal expenses",
+      "text": "Enter the relevant amounts for personal expenses. Calculate the total of all expenses, which appears in the Personal Expenses field."
+    },
+    {
+      "heading": "Entering personal assets and liabilities",
+      "text": "Agricultural property and commercial, industrial and residential non-business property are reported separately. Mandatory particulars for property include the type, form and address: unit number, complex or street or block or sector, and locality or road or village. Selection of the union council provides the tehsil, district, division, province and country. Record the land area, covered area, measurement unit and acquisition date. Enter the value of the property in the amount field. Repeat for additional properties.\nFor business capital, provide the full business name without M/S, select the type, form and accounting system or method, and record the acquisition date. Enter the total value of investment in the business. Repeat for each additional business investment.\nNon-business investments include accounts, annuities, bonds, certificates, debentures, deposits, funds, instruments, policies, shares, stocks and units. Provide the type and form of investment, account or instrument number for account-related investments, and the relevant bank or institution. The investment form includes currency and opening or acquisition date."
+    }
+  ]
+}

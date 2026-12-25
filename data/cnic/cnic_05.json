@@ -1,0 +1,27 @@
+{
+  "id": "cnic_05",
+  "service": "cnic",
+  "title": "NADRA Registration Policy (Version: RP-6.0.2) - Minor's (under 18 years of age) Registration",
+  "source_url": "https://www.nadra.gov.pk/assests/downloadsPdf/registration-policy-6-0-2-english.pdf",
+  "date": "2026-09-18",
+  "date_type": "published",
+  "collected_on": "2026-11-29",
+  "sections": [
+    {
+      "heading": "Minor's (under 18 years of age) Registration",
+      "text": "Registration under 18 (Minor) citizens: New / Fresh registration of under 18 years citizen is carried out under Section 9 of NADRA Ordinance 2000, wherein every parent or guardian is bound to register the minor within one month of his/her birth.\nChild Registration Certificate: Under this Registration, minor is issued an ID number on a certificate as per schedule VI under Rule 18 (1) of NIC Rules 2002 called Child registration certificate. Same number will be later used to obtain identity card on attaining the age of 18 years by minor. After amendment in NIC Rules 2002, CRC is issued to each child separately with biometrics information and expiry dates. Accordingly, presence of minors above age of three (03) years is mandatory. Additionally, photograph of minors below the age of three (03) years shall also be captured for the purpose of passport issuance.\nJuvenile card: This is also a certificate issued to a citizen of below 18 years under Rule 18(1) in the form of a card, carrying same value as of CRC. However, while registering through this certificate, minor has to be present as a primary applicant."
+    },
+    {
+      "heading": "Requirements - Fresh / New Registration Under 18 years of age",
+      "text": "For Resident / Non-Resident and intending to be Non-Resident citizen\nCRC\n1. Application by any one of the parents or guardian(s) with identity card number\n2. Computerized Birth certificate (verified) of UC / Municipal Committee / Cantonment or Foreign detailed Birth certificate or S1 Form issued by Embassy / Mission or Citizenship / Naturalization certificate\nJuvenile Card\n1. Application by / on behalf of minor (Through Mobile App)\n2. Identity card number of parent(s) or guardian(s)\n3. Computerized Birth certificate (verified) of UC / Municipal Committee / Cantonment or Foreign detailed Birth certificate or S1 Form issued by Embassy / Mission or Citizenship / Naturalization certificate\n4. Biometric verification by one of the parents / guardians"
+    },
+    {
+      "heading": "NICOP / SMART NICOP",
+      "text": "NICOP is issued under Section 12 of NADRA Ordinance 2000. A minor whether living abroad or intending to live abroad has an option to get registration through NICOP."
+    },
+    {
+      "heading": "Requirements - Fresh / New Registration of under 18 years of age (NICOP / SMART NICOP)",
+      "text": "For Non-Resident\n1. Application by / on behalf of minor (Through Mobile App)\n2. Identity card number of parent(s) or guardian(s)\n3. Foreign detailed Birth certificate or S1 Form issued by Pak Mission or Citizenship / Naturalization certificate AND Foreign passport or Residence Permit or Travel document or Undertaking \"A\" duly attested by Pakistan Mission\n4. Biometric verification by one of the parents / guardian OR Attestation of CNICF as per Regulation 9 (a-h)\nFor Intending to be non-Resident Citizen\n1. Application by / on behalf of minor (Through Mobile App)\n2. Identity card number of parent(s) or guardian(s)\n3. Computerized Birth certificate (verified) of UC / Municipal Committee / Cantonment or Citizenship / Naturalization certificate\n4. Biometric verification by one of the parent / guardian OR Attestation of CNICF as per Regulation 9 (a-h)"
+    }
+  ]
+}

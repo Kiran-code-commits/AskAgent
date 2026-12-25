@@ -1,0 +1,63 @@
+{
+  "id": "passport_04",
+  "service": "passport",
+  "title": "Passport Application Process (8 steps)",
+  "source_url": "https://dgip.gov.pk/passport/process.php",
+  "date": "2026-10-23",
+  "date_type": "page_last_modified",
+  "collected_on": "2026-11-23",
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Passport Application Process There are two types of Passport Application Process: Apply Online Passport Renewal for (Inland & Overseas Pakistanis) or Minor Modifications / New Passport for New Borns, for Overseas Pakistanis Apply at Regional Passport Office / Pakistan Mission Abroad for New / Renewal / Modification Cases"
+    },
+    {
+      "heading": "1. Apply Online Passport Renewal",
+      "text": "(for inland & overseas Pakistanis) Apply Online Passport"
+    },
+    {
+      "heading": "2. Apply at Regional Passport Office / Pakistan Mission Abroad",
+      "text": ": The applicant will go through the following steps at Regional Passport Offices in Pakistan and Pakistan Missions abroad for obtaining the Passport: Arrival of the Applicant at Customer Service Counter. Capturing of Photograph + Token Issuance with QR Code. Biometrics/Finger Prints capture. Data Entry. Verification as per Office Record. (ECL/BL) Interview and Decision by Assistant Director. Fee Payment via QR Code Passport Delivery (Collection of Passport) Note: The Regional Passport Offices in Pakistan where the One Window facilitation desk has been launched, Step-2 to Step-5 as elaborated above, have to be processed at one desk."
+    },
+    {
+      "heading": "Step 1 – Arrival of Applicant at Customer Service Counter",
+      "text": "The applicant will approach the customer service counter at Regional Passport Office. The applicant will be guided about the process flow of the System for applying for the passport. After having the requisite documents, the applicant will be guided to the Token Counter."
+    },
+    {
+      "heading": "Step 2 – Capturing of Photograph + Token Issuance with QR Code",
+      "text": "The applicant will produce the original CNIC/Smart-Card/NICOP or Children Registration Certificate (CRC)/B-Form, in case of below 18 years of age, along with its copies . The Official will proceed with capturing of applicant’s data i.e. photograph, CNIC Number, application type etc. QR Code based token will be issued to the applicant. The applicant should check his details on token i.e. Application type, Priority type, CNIC/CRC number . In case of any discrepancy, he should immediately report to an official at the token counter, otherwise, the applicant has to go through twice to all the subsequent stages."
+    },
+    {
+      "heading": "Step 3 – Biometric Data Capture (Finger Prints)",
+      "text": "The applicant after obtaining token will approach the Biometric Counter as soon as his token number appears at Biometric Capturing Counter. The official at the Counter will capture his right thumb, right index finger, Left Thumb and Left index finger impressions."
+    },
+    {
+      "heading": "Step 4 – Data Entry",
+      "text": "Note: Provide your valid mobile no. / email id at Data Entry Stage, during passport applying process, to receive your passport status via SMS / email from 9988 / Email Rabta Service. The applicant will move to the Data Entry Counters as soon as his token number appears on the Counter. The official will enter all the required data of the applicant while the data entry screen will also be visible to the Applicant. In case of any modification in data, the Applicant should guide the official accordingly. After the data entry is completed Data Entry Form will be printed by the operator and will be presented to the Applicant for rechecking/verification. The applicant will verify all its contents by signing the form. The form will be delivered to the applicant for further processing."
+    },
+    {
+      "heading": "Step 4 – Data Entry: changes to data",
+      "text": "NOTE: ANY CHANGE IN THE DATA SHOULD BE POINTED OUT AT THIS STAGE. ONCE THE INFORMATION HAS BEEN SAVED, FOR ANY MODIFICATION THE TOKEN WILL HAVE TO BE CANCELLED AND THE APPLICANT WILL HAVE TO GO THROUGH THE WHOLE PROCESS AGAIN. AFTER ALLOWING “GO AHEAD” THE DATA BY THE ASSISTANT DIRECTOR, NO CHANGE IN THE DATA WILL BE POSSIBLE."
+    },
+    {
+      "heading": "Step 5 – Verification as per Office Record (ECL/BL)",
+      "text": "The applicant will approach the ECL/BL Desk having Form. The verification against Exit Control List (ECL) and Black List (BL) will be carried out and official on the desk will affix clearance stamp on the data form after checking the record. The persons borne on ECL or BL, their passport process would be stopped here until its removal from such lists, as per rules/SOP."
+    },
+    {
+      "heading": "Step 6 – Interview & Decision by Assistant Director",
+      "text": "Finally, the applicant will appear before Assistant Director / Officer In-charge when his token number appears on the decision counter, along with all the relevant documents and Data Form. The Assistant Director/ Officer In-charge will interview the applicant and satisfy himself with respect to the National Status/credibility of the applicant. Upon his satisfaction, he will allow, “Go ahead” the case, otherwise he can ask for additional documents. If required he will refer the case to Security Agency for determination of National Status of the applicant as citizen of Pakistan."
+    },
+    {
+      "heading": "Step 6 – Minors and deferred cases",
+      "text": "The Assistant Director will defer the case of Applicant below 18 years of age and will hand over the printed form to the applicant for attestation of his data form, from a Government Gazetted officer. The attester will have to write his/her CNIC No./ Contact No. besides affixing by-name official stamp on the form. On production of data form (duly attested) the deferred token of minor will be allowed go-ahead. After allowing go-ahead by Assistant Director, the applicant may leave the Passport Office, as the process is complete, by taking token generated at Step 2. In case the matter is deferred due to some additional documents or case referred to the Security Agency for determination of National Status by the Assistant Director/ Officer In-charge, the applicant may also leave the office, as the remaining process will be completed upon receipt of documents/clearance report from Security Agency. The applicant would be informed upon receipt of clearance report telephonically."
+    },
+    {
+      "heading": "Step 7 – Fee Payment via QR Code",
+      "text": "After generating a QR-based passport token the applicant can pay their passport Fee by scanning the QR code through any digital payment platform, e.g., EasyPaisa, JazzCash, Online banking, etc . After successful utilization of passport fee payment, passport will be sent to production section for further printing process."
+    },
+    {
+      "heading": "Step 8 – Passport Delivery (Collection of Passport)",
+      "text": "After successful completion of above stages:- The applicant will visit the Passport Delivery counter along with Original Token, on the given date for passport collection. The passport will only be delivered to the applicant himself/herself or his/her blood relative. The applicant will also be intimated about the status of their passport via SMS service 9988 inside Pakistan, while the Email Rabta service will inform about the status of the passport to overseas Pakistanis, if they have given their correct Mobile No. / Email ID at the data entry stage. Note: Passports dispatched from the Production facility for delivery to the applicants within prescribed processing period, can be tracked through SMS Service / Helpline but to reach their destination i.e. respective Regional Passport Office (RPO) or Foreign Mission (FM) they may take some shipment time."
+    }
+  ]
+}

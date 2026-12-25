@@ -1,0 +1,17 @@
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-google-genai
+langgraph
+faiss-cpu
+sentence-transformers
+tiktoken
+pydantic
+numpy
+pandas
+matplotlib
+seaborn
+ipywidgets
+ipython

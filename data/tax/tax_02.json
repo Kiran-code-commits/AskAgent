@@ -1,0 +1,31 @@
+{
+  "id": "tax_02",
+  "service": "tax",
+  "title": "Register for Income Tax",
+  "source_url": "https://www.fbr.gov.pk/categ/income-tax/51148/30846/71150",
+  "date": "2026-11-30",
+  "date_type": "collection_date",
+  "collected_on": "2026-11-30",
+  "sections": [
+    {
+      "heading": "Online Registration",
+      "text": "FBR's online income-tax registration procedure is available for individuals rather than for an Association of Persons or a company. The taxpayer is directed to read the user guide and prepare a computer, scanner and internet connection. A mobile phone with a SIM registered against the individual's own CNIC and an email address belonging to that individual are needed. The online registration route is provided through Iris."
+    },
+    {
+      "heading": "Scanned Documents for Online Registration",
+      "text": "An individual preparing an online application should have a scanned PDF copy of the certificate showing maintenance of a personal bank account in the individual's own name. Where the individual has a business, FBR also specifies evidence of tenancy or ownership of the business premises and a paid utility bill for those premises that is not older than three months."
+    },
+    {
+      "heading": "Registration at Facilitation Counters",
+      "text": "FBR also offers registration at facilitation counters in Tax Houses. This route covers individuals, AOPs and companies, and is described for both income tax and sales tax. An individual visiting a facilitation counter must appear personally and bring the original CNIC, a phone with a SIM registered to that CNIC, a personal email address and the original bank-account maintenance certificate. If the individual operates a business, the original premises evidence and recent paid utility bill are also listed."
+    },
+    {
+      "heading": "Documents for AOP Registration",
+      "text": "One of the AOP's members or partners must attend the counter in person. The listed documents include the partnership deed and, for a registered firm, its registration certificate; the CNICs of members or partners; authorization on AOP letterhead signed by all members or partners; the representative's CNIC-registered mobile phone not already registered with FBR; the AOP email address; and original certificate of maintenance of an AOP bank account. Business-premises evidence and a qualifying utility bill apply where there is a business."
+    },
+    {
+      "heading": "Documents for Company Registration",
+      "text": "The company's principal officer attends personally. The list includes incorporation certificate, CNICs of directors, directors' signed letter authorizing the officer, the officer's CNIC-registered SIM not already registered with FBR, company email address and company bank-account certificate. If applicable, original business-premises ownership or tenancy evidence and a paid utility bill not older than three months are listed."
+    }
+  ]
+}

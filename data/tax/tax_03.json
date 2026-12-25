@@ -1,0 +1,39 @@
+{
+  "id": "tax_03",
+  "service": "tax",
+  "title": "Filing Tax Return (Declaration) Manual",
+  "source_url": "https://help.fbr.gov.pk/?p=2611",
+  "date": "2026-11-30",
+  "date_type": "collection_date",
+  "collected_on": "2026-11-30",
+  "sections": [
+    {
+      "heading": "Declaration of Salary Income",
+      "text": "Taxpayers earning employment income must enter their annual salary, wages and other remuneration, including arrears of salary, in the employment section of the income tax return. The declared income is used to calculate the applicable income tax liability."
+    },
+    {
+      "heading": "Calculation and Payment of Income Tax",
+      "text": "The computation section of the income tax return displays the admitted income tax payable by the taxpayer. A Payment Slip ID (PSID) can be generated for payment of the admitted income tax."
+    },
+    {
+      "heading": "Wealth Statement Requirements",
+      "text": "Completion of the income tax return involves providing the relevant information in the applicable sections of the wealth statement. The information must be reconciled before the return can be submitted successfully."
+    },
+    {
+      "heading": "Wealth Reconciliation",
+      "text": "The income tax return process can only be completed when the unreconciled amount in the wealth statement is adjusted to zero."
+    },
+    {
+      "heading": "Claiming Tax Payments",
+      "text": "Taxpayers can claim payments against their income tax return. Previously claimed payments can also be removed, after which they become available under unclaimed payments."
+    },
+    {
+      "heading": "Supporting Documents",
+      "text": "Taxpayers can attach relevant supporting documents to their income tax return where required."
+    },
+    {
+      "heading": "Final Submission of Income Tax Return",
+      "text": "After entering and calculating the required information, the taxpayer must save the return. Submission is completed using the taxpayer’s four-digit PIN."
+    }
+  ]
+}
